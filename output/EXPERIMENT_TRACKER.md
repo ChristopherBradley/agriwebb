@@ -1,34 +1,32 @@
-# Experiment Tracker — Tree Cover and Pasture Biomass
+# Experiment Tracker — Tree Cover and Pasture Biomass (Revised)
 
-> Fresh run numbering (R001+). This is a new investigation post-NORA-restart, not a continuation
-> of the archived mortality investigation's R001–R081
-> (`output/archive/2026-08-27_shelterbelt-mortality-stage1-5/EXPERIMENT_TRACKER.md`).
+> Fresh run numbering (R001+), not a continuation of the archived investigation's R001-R081
+> (`output/archive/2026-08-27_shelterbelt-mortality-stage1-5/EXPERIMENT_TRACKER.md`). Replaces the
+> original 18-run, two-claim tracker after `refine-research` cut the plan to one claim — see
+> `output/refine-logs/REFINE_REPORT.md` for why.
 
 | Run ID | Milestone | Purpose | System / Variant | Split | Metrics | Priority | Status | Notes |
 |--------|-----------|---------|-------------------|-------|---------|----------|--------|-------|
-| R001 | M0 | Pull `CIBO_HISTORICAL_TSDM_80X80_V3`, filtered to beta cohort | national pull, chunked, local filter | — | rows landed, coverage | MUST | TODO | One Duo push. See EXPERIMENT_PLAN.md's correction note. |
-| R002 | M0 | Valid-pixel quality filter | ≥80% valid cells (proposed) | paddock-months | n retained | MUST | TODO | Threshold pending user confirmation |
-| R003 | M0 | Contamination diagnostic (Idea A) | BARE/valid-pixel/amplitude ~ cover | full panel | coefficients | MUST | TODO | STOP gate if contamination signature found |
-| R004 | M1 | TOTAL TSDM triptych leg | property FE spline | full panel | RR-equivalent, kg/ha per 10pp | MUST | TODO | |
-| R005 | M1 | GREEN TSDM triptych leg | property FE spline | full panel | kg/ha per 10pp | MUST | TODO | |
-| R006 | M1 | DRY TSDM triptych leg | property FE spline | full panel | kg/ha per 10pp | MUST | TODO | |
-| R007 | M1 | Placebo (permuted cover) x3 | same specs as R004-R006 | full panel | null-distribution comparison | MUST | TODO | |
-| R008 | M1 | Destocked-paddock-months estimate (Idea C) | same spec, destocked subset | destocked only | kg/ha per 10pp | MUST | TODO | Uses PADDOCK_LOAD_HISTORIES occupancy flag |
-| R009 | M2 | Drought x cover interaction, SILO-defined | paddock FE, SPEI<=-1 | full panel | gamma, delta | MUST | TODO | SILO already local, no pull |
-| R010 | M2 | Same interaction, BARRA-defined drought period | paddock FE | full panel | gamma, delta | MUST | TODO | Robustness axis vs R009, not a replacement |
-| R011 | M2 | Continuous rainfall-anomaly robustness version | paddock FE, rolling 3/6mo anomaly | full panel | gamma, delta | NICE | TODO | |
-| R012 | M3 | Confirm `linear_categories` national raster path | — | — | path found y/n | MUST | TODO | **Blocking** — do not proceed to R013 on an assumed path |
-| R013 | M3 | Zonal-extract cover_linear / cover_blocky | linear_categories raster | beta paddocks | cover_linear, cover_blocky | MUST | BLOCKED | Blocked on R012 |
-| R014 | M3 | Zonal-extract sheltered_frac | gch_v2_ag_indices shelter_categories | beta paddocks | sheltered_frac | MUST | TODO | Path already confirmed current (2026-08-26) |
-| R015 | M3 | Horse-race: cover_pp10 vs richer covariates, TSDM outcome | property FE | full panel | partial R2/AIC | MUST | TODO | Depends on R013/R014 |
-| R016 | M3 | Horse-race re-fit on archived mortality outcome | property FE, read-only reuse of archived table | archived analysis table | partial R2/AIC, coefficient by sub-covariate | MUST | TODO | Read-only against archived Stage1-5 data |
-| R017 | M3 | Specification-curve sweep (Idea G) | ~20-40 specs | both outcomes | coefficient distribution | MUST | TODO | |
-| R018 | M4 | Height-scaled exposure vs flat sheltered_frac (Idea M) | H-banded shares | tall-shelterbelt subset | AIC/partial R2 delta | NICE | TODO | Only if R015/R017 show a real effect worth refining |
+| R001 | M0 | Pull `CIBO_HISTORICAL_TSDM_80X80_V3`, filtered to beta cohort | national pull, chunked, local filter | — | rows landed, coverage | MUST | TODO | One Duo push |
+| R002 | M0 | Valid-pixel quality filter | >=80% valid cells | paddock-months | n retained | MUST | TODO | Threshold pre-declared, not swept |
+| R003 | M0 | Contamination diagnostic | BARE/valid-pixel/amplitude ~ cover | full panel | coefficients vs. pre-declared numeric pass/fail rule | MUST | TODO | STOP gate |
+| R004 | M1 | Descriptive TOTAL/GREEN/DRY triptych + placebo | property FE, 1000-permutation placebo | full panel | kg/ha per 10pp vs placebo band | MUST | TODO | Context table, not the claim |
+| R005 | M1 | Drought x cover interaction, SILO SPEI-3/6 | paddock FE, PPML, month FE, wild bootstrap SEs | full panel | gamma, delta | MUST | TODO | **Anchor result** |
+| R006 | M1 | Destocked-month subsample replication | same spec as R005 | destocked only | gamma, delta | MUST | TODO | Anti-claim (b) check |
+| R007 | M1 | Biomass negative-control stratum | same spec | non-grazing / spatially-offset placebo stratum | gamma, delta | MUST | TODO | Anti-claim (c) check |
+| R008 | M1 | Residual spatial autocorrelation gate | Moran's I on model residuals (reuse archived B4.1 code) | full panel | Moran's I, p-value | MUST | TODO | Fallback: spatial-block CV if significant |
+| R009 | M1 | log(1+TSDM) OLS robustness | OLS, same FE structure | full panel | gamma, delta | NICE | TODO | Named robustness, not primary |
 
-## Deferred / Follow-On Ideas (not yet run-numbered)
+## Deferred (not run-numbered — pending C1's result and/or user sign-off)
 
-Per `IDEA_REPORT.md`'s sequencing: Idea H (within-year heat gating), Idea I (phenology/senescence
-timing), Idea J (pasture stability outcomes), Idea K (formal mediation cover→TSDM→mortality — only
-after R004-R017 give a signed effect worth mediating), Idea L (apparent-area overstocking,
-descriptive half only — mortality half is gated on crippled single-year stocking data), Idea N
-(Sentinel-2 downscaling — only if R018 shows Idea M worth extending).
+- Archived-mortality re-fit (previously "C2") — cut entirely; if revisited, scope as a
+  separately-labelled Stage 6 of the archived investigation, not this tracker.
+- Richer-covariate horse-race (linear/blocky, wind-sheltered fraction, specification-curve sweep),
+  height-scaled exposure (Idea M), Sentinel-2 downscaling (Idea N) — all need a national 10m
+  category raster whose current path is **unconfirmed**; the user has asked not to proceed without
+  sign-off (candidate path `/scratch/xe2/cb8590/barra_trees_s4_ag_noxy_df_4326_2025/indices/` is
+  under active concurrent development in a separate project).
+- Seasonal wind-sheltered fraction (wind rotates on fixed geometry) — flagged in
+  `FINAL_PROPOSAL.md` as the strongest deferred follow-on, but needs new raster processing, not a
+  zonal join.
+- Ideas H/I/J/K/L/N from `IDEA_REPORT.md` — unchanged deferral status.

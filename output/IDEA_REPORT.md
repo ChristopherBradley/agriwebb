@@ -165,11 +165,16 @@ how several ideas should be read:
 - **Hypothesis**: a planted linear windbreak and a blocky remnant-bush patch are agronomically
   different objects that `cover_pp10` conflates. Predicted: linear cover ≈ null/positive on
   TSDM (narrow shading footprint, wide sheltered apron); blocky cover ≈ negative (occupies the
-  paddock's worst land, confounded with intrinsic land quality). **This is the single best
-  candidate for actually resolving the archived investigation's still-unexplained positive
-  cover-mortality association**: re-fit the archived mortality model with the same linear/blocky
-  split, and if the wrong-signed result is carried entirely by blocky remnant patches, eight
-  refuted explanations become one confirmed one.
+  paddock's worst land, confounded with intrinsic land quality). **Correction (2026-08-27, after
+  `refine-research`): this framing overstated what a mortality re-fit could establish.** The
+  archived investigation's own Stage 1 negative control already fired (cover predicts mortality
+  just as strongly where shelter is physically impossible) and its own anti-claim table records
+  "ANTI-CLAIM SUPPORTED — the association is confounded" — a well-powered null on the shelter
+  hypothesis, not an open puzzle a covariate split can "close." A linear/blocky re-fit of that
+  frozen table is at best a robustness check on an already-refuted claim (does the confound
+  concentrate in blocky/land-quality-proxying cover specifically?), not a route to resolving it.
+  See `output/refine-logs/FINAL_PROPOSAL.md` for the full reasoning — the mortality re-fit was
+  ultimately cut from the near-term plan entirely.
 - **Minimum analysis**: zonal-extract `cover_linear` / `cover_blocky` per AgriWebb paddock from
   the already-computed national 10 m category rasters (a `linear_categories`-style product exists
   nationally — a by-state/global summary of it is at `/scratch/xe2/cb8590/linear_categories_stats/`,

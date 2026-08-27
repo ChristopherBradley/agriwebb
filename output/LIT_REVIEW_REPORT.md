@@ -11,9 +11,18 @@ Restarts the project from the top of the NORA pipeline after five stages of ad h
 (wrong-signed) association** between canopy cover and all-cause mortality, robust to property
 fixed effects, terrain, land quality, infrastructure distance and recording-delay controls, plus a
 wrong-signed cold-stress interaction in a case-crossover design — i.e. the classic protective
-shelterbelt story did not show up. This review was scoped accordingly: as much attention to
+shelterbelt story did not show up. **Correction (added 2026-08-27, after a `refine-research` pass
+caught this was dropped here): Stage 1's own negative control fired** — cover predicted mortality
+just as strongly (RR 1.236 vs. the main-effect RR 1.190) in confined settings where shelter is
+physically impossible, and residual spatial autocorrelation survived property FE (Moran's *I* =
+0.182, p=0.001). The archived investigation's own verdict was **"ANTI-CLAIM SUPPORTED — the
+association is confounded"** — a well-powered null on the shelter hypothesis, not an open puzzle
+with an unknown-but-findable mechanism. Stages 2–5's eight refuted candidates narrowed what the
+confound *isn't*, not what it *is*. This review was scoped accordingly: as much attention to
 null/mixed/adverse shelter findings as to the classic protective story, plus the three follow-on
-outcomes now under consideration (pasture biomass, weight gain, heat-stress deaths).
+outcomes now under consideration (pasture biomass, weight gain, heat-stress deaths) — treated as
+questions worth asking on their own merits, not as guaranteed routes to resolving the archived
+puzzle.
 
 ---
 
