@@ -1,0 +1,10 @@
+{
+  "title": "Parameterization of the APSIM model for simulating palisadegrass growth under continuous stocking in monoculture and in a silvopastoral system",
+  "authors": "Gomes et al.",
+  "year": 2020,
+  "venue": "Agricultural Systems",
+  "citations": 18,
+  "url": "https://consensus.app/papers/details/cb56434d933553da9e1c8148c3b86ca9/",
+  "query": "tree shading pasture biomass silvopasture",
+  "finding": "Process-based (APSIM) model reproduces forage mass under both full-sun and shaded silvopasture (R2 0.76-0.94) but explicitly does not yet model soil-moisture competition -- a modelling-gap note relevant if biomass work moves beyond a purely statistical/observational design."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Predictive Modeling of Above-Ground Biomass in Brachiaria Pastures from Satellite and UAV Imagery Using Machine Learning Approaches",
+  "authors": "Alvarez-Mendoza et al.",
+  "year": 2022,
+  "venue": "Remote Sensing",
+  "citations": 38,
+  "url": "https://consensus.app/papers/details/9ea5967a8ec05c318689e656100a861e/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "Satellite-scale AGB models (R2 0.45-0.60) clearly underperform UAV-scale models (R2 0.70-0.76) -- a caution on the ceiling accuracy to expect from a purely satellite-derived (CIBO TSDM) biomass panel."
+}

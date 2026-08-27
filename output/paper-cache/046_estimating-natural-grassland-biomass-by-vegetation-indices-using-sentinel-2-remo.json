@@ -1,0 +1,10 @@
+{
+  "title": "Estimating natural grassland biomass by vegetation indices using Sentinel 2 remote sensing data",
+  "authors": "Guerini Filho et al.",
+  "year": 2020,
+  "venue": "International Journal of Remote Sensing",
+  "citations": 114,
+  "url": "https://consensus.app/papers/details/a3a076533d4254d486b5a9cfe561e477/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "Green biomass R2 up to 0.65 but senescent/total biomass R2<=0.50 -- reinforces the green-vs-total measurement caveat above."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Comparison of Ground-Based, Unmanned Aerial Vehicles and Satellite Remote Sensing Technologies for Monitoring Pasture Biomass on Dairy Farms",
+  "authors": "Gargiulo et al.",
+  "year": 2023,
+  "venue": "Remote Sensing",
+  "citations": 17,
+  "url": "https://consensus.app/papers/details/5da8fff370ce50758d0dfdfae5e1b0bf/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "Australian (NSW) multi-sensor comparison; satellite NDVI RMSE 226-347 kg DM/ha depending on pasture species -- directly relevant benchmark, same country/climate as our beta farms."
+}

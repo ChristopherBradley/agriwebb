@@ -1,0 +1,10 @@
+{
+  "title": "Global risk of heat stress to cattle from climate change",
+  "authors": "North et al.",
+  "year": 2023,
+  "venue": "Environmental Research Letters",
+  "citations": 54,
+  "url": "https://consensus.app/papers/details/5dc1cdd062345a04bd70b76cd4649f57/",
+  "query": "heat stress mortality events",
+  "finding": "Synthesis of 164 records: median THI threshold for onset of negative cattle impacts = 68.8 (95% CI 67.3-70.7) -- gives a concrete, literature-grounded starting threshold for constructing a THI-based heat index from AW_PADDOCKS_CLIMATE's MAX_TEMP/RH_TMAX."
+}

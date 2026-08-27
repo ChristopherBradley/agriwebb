@@ -1,0 +1,10 @@
+{
+  "title": "Canopy height and biomass prediction in Mombaca guinea grass pastures using satellite imagery and machine learning",
+  "authors": "Bretas et al.",
+  "year": 2023,
+  "venue": "Precision Agriculture",
+  "citations": 18,
+  "url": "https://consensus.app/papers/details/ccd677da038f551b855f59fc16b30050/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "Sentinel-2 + random forest across 54 real paddocks (not plots) in Brazil, R2=0.61-0.69 for biomass -- closest prior-art analogue for a multi-paddock, satellite-only, working-farm design like this project's."
+}

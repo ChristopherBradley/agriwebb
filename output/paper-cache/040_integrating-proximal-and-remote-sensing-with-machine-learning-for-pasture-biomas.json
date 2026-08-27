@@ -1,0 +1,10 @@
+{
+  "title": "Integrating Proximal and Remote Sensing with Machine Learning for Pasture Biomass Estimation",
+  "authors": "Candido et al.",
+  "year": 2025,
+  "venue": "Sensors",
+  "citations": 10,
+  "url": "https://consensus.app/papers/details/a062218a542258bb998dd6dfb8f1ec8b/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "XGBoost + Landsat 7 vegetation indices achieved R2=0.86, MAE=414 kg/ha for pasture biomass -- best-in-class accuracy benchmark for any TSDM-based analysis using the Snowflake CIBO_HISTORICAL_TSDM tables."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Using vegetation indices from nanosatellites for timely prediction of pasture biomass",
+  "authors": "Ogungbuyi et al.",
+  "year": 2025,
+  "venue": "Total Environment Advances",
+  "citations": 3,
+  "url": "https://consensus.app/papers/details/5510ec3340bc5b9a9b0f7f07c3a05b14/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "NDVI/SAVI/EVI show OPPOSITE-signed correlations with green vs total (senesced-inclusive) biomass -- a direct methodological warning: a 'biomass' outcome must specify green vs total TSDM, or a tree-cover effect could flip sign purely from that definitional choice."
+}

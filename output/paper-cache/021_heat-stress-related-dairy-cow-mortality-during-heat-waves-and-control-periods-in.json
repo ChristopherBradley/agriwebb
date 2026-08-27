@@ -1,0 +1,10 @@
+{
+  "title": "Heat stress related dairy cow mortality during heat waves and control periods in rural Southern Ontario from 2010-2012",
+  "authors": "Bishop-Williams et al.",
+  "year": 2015,
+  "venue": "BMC Veterinary Research",
+  "citations": 63,
+  "url": "https://consensus.app/papers/details/265a0df3dfbf52a5a4563863b456c5c4/",
+  "query": "heat stress mortality events",
+  "finding": "Poisson regression on farm-level mortality vs a kriged heat stress index: +1 HSI unit -> 1.03x mortality; a typical heat wave (+8.6 HSI) -> 1.27x mortality. Directly analogous design to this project's paddock-mortality models, but for heat rather than cold."
+}

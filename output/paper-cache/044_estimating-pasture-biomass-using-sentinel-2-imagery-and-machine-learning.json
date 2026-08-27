@@ -1,0 +1,10 @@
+{
+  "title": "Estimating Pasture Biomass Using Sentinel-2 Imagery and Machine Learning",
+  "authors": "Chen et al.",
+  "year": 2021,
+  "venue": "Remote Sensing",
+  "citations": 94,
+  "url": "https://consensus.app/papers/details/45b6145f4630515da5c3a81568705afc/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "5 Tasmanian dairy farms, sequential neural net, R2~0.6, RMSE~356 kg DM/ha -- another Australian, paddock-level benchmark; notes farm-specific management practices affect prediction accuracy (a property-level confound analogous to this project's property fixed effects)."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Forage biomass estimation using UAV-based remote sensing and machine learning: A tool for assessing management practices",
+  "authors": "Zhao et al.",
+  "year": 2025,
+  "venue": "Ecological Informatics",
+  "citations": 8,
+  "url": "https://consensus.app/papers/details/8170fc6309d6536ba695d45f0061aa1d/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "UAV-based DM estimation R2=0.76 used to detect management-practice effects (grazing, fertilisation, supplementation) -- demonstrates the sensitivity needed to detect a tree-cover management effect of comparable or smaller size."
+}

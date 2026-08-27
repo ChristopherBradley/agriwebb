@@ -1,0 +1,10 @@
+{
+  "title": "Climate-Resilient Grazing in the Pastures of Queensland: An Integrated Remotely Piloted Aircraft System and Satellite-Based Deep-Learning Method for Estimating Pasture Yield",
+  "authors": "Barnetson et al.",
+  "year": 2021,
+  "venue": "AgriEngineering",
+  "citations": 7,
+  "url": "https://consensus.app/papers/details/7d392eda8f735770ac75e1e60166d801/",
+  "query": "remote sensing pasture biomass TSDM",
+  "finding": "Queensland TSDM (t/ha) modelling via Planet Dove + RPAS, error range 0.8-1.8 t/ha -- same TSDM units and Australian rangeland context as the Snowflake BETA_TSDM_80X80/CIBO tables."
+}
