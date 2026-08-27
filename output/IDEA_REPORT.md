@@ -129,6 +129,15 @@ how several ideas should be read:
 ### Tier 2 — strongest causal design (several days)
 
 #### Idea D: Drought/wet-period × cover interaction with paddock fixed effects
+- **Novelty check (2026-08-27, run retroactively — see `output/NOVELTY_REPORT.md`)**: **8/10,
+  PROCEED.** This is now the sole surviving anchor claim after `refine-research` (see
+  `output/refine-logs/FINAL_PROPOSAL.md`). The drought-buffering *mechanism* is not novel
+  (established globally by Hernández-Salmerón et al. 2022); the novel part is testing it with a
+  **paddock-level fixed-effects design** at **national, multi-year, commercial-farm scale** —
+  no prior work (small-plot agroforestry trials, Australian satellite-monitoring papers, or the
+  operational AussieGRASS/Long Paddock system) combines those three elements. Position any
+  write-up as confirming/extending the known mechanism under a much stronger identification
+  strategy, not as discovering it.
 - **Hypothesis**: cover's effect on TSDM *crosses over* by climate period — negative or null in
   wet years (light competition binds), positive in drought (moisture conservation, reduced VPD).
   Now backed by an established global pattern (Hernández-Salmerón et al. 2022) rather than pure

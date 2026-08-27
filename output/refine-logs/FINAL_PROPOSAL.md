@@ -1,3 +1,16 @@
+> **Addendum (2026-08-27, after `idea-review`)**: this document is left as the frozen
+> refine-research output. A subsequent `idea-review` pass (`output/IDEA_REVIEW_REPORT.md`, verdict
+> PROCEED WITH CHANGES) found this proposal's headline claim — "paddock FE absorbs every
+> time-invariant confounder" — overstated: it protects the *level* of cover but not the
+> drought×cover *interaction*, which is identified off anything time-varying that correlates with
+> both cover and drought (terrain, pasture type, drought-driven management response, retrieval
+> artefacts) — and this project's own B6 case-crossover already demonstrated exactly this failure
+> mode on a different outcome. It also found the TSDM external-validation gap below, labelled
+> "unresolved," has untried candidate fixes already in the project's own schema probe, and a
+> blocking technical risk (join-key encoding mismatch) neither this document nor Revision 1 of
+> `EXPERIMENT_PLAN.md` caught. **`output/EXPERIMENT_PLAN.md` (Revision 2) is the current,
+> corrected operational plan — read that, not this document, for what to actually run.**
+
 # Research Proposal: Tree Cover and Pasture Biomass — A Paddock-FE Drought-Interaction Test
 
 **Status**: REVISE-addressed after 1 round (adapted process — see note below; not independently

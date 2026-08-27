@@ -16,9 +16,12 @@ caught this was dropped here): Stage 1's own negative control fired** — cover 
 just as strongly (RR 1.236 vs. the main-effect RR 1.190) in confined settings where shelter is
 physically impossible, and residual spatial autocorrelation survived property FE (Moran's *I* =
 0.182, p=0.001). The archived investigation's own verdict was **"ANTI-CLAIM SUPPORTED — the
-association is confounded"** — a well-powered null on the shelter hypothesis, not an open puzzle
-with an unknown-but-findable mechanism. Stages 2–5's eight refuted candidates narrowed what the
-confound *isn't*, not what it *is*. This review was scoped accordingly: as much attention to
+association is confounded"** — a well-powered null on the *shelter* hypothesis specifically.
+**Precision correction (2026-08-27, after `idea-review`): this is not the same as saying the
+puzzle is fully closed** — the archive's own Stage 5 language is "the standing, unexplained
+result," and Stages 2-5's eight refuted candidates narrowed what the confound *isn't*, not what it
+*is*. The shelter explanation is dead; the confound's actual identity remains genuinely open. This
+review was scoped accordingly: as much attention to
 null/mixed/adverse shelter findings as to the classic protective story, plus the three follow-on
 outcomes now under consideration (pasture biomass, weight gain, heat-stress deaths) — treated as
 questions worth asking on their own merits, not as guaranteed routes to resolving the archived
