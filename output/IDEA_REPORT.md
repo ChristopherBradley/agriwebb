@@ -3,9 +3,32 @@
 **Direction**: Does paddock-level tree cover affect pasture biomass (satellite-derived TSDM) on
 AgriWebb beta farms — the top-ranked gap (8.75/10) from `output/LIT_REVIEW_REPORT.md`.
 **Generated**: 2026-08-27
-**Ideas evaluated**: 14 generated (Phase 2, independent brainstorm) → 12 survived filtering →
-0 piloted (see note on Phase 5 below) → 6 recommended for near-term execution, 6 kept as
-sequenced follow-ons.
+**Ideas evaluated**: 14 generated (Phase 2, independent brainstorm) + 1 added from user feedback
+(Idea N) = 15 total → 14 survived filtering (1 eliminated) → 0 piloted (see note on Phase 5 below)
+→ 9 recommended for near-term execution, 6 kept as sequenced follow-ons.
+
+**Corrections (2026-08-27, after user review)** — four factual corrections that materially change
+feasibility, folded into the sections below rather than left as a separate errata list:
+1. The H-banded windbreak-exposure idea was wrongly eliminated. The 1H–20H benefit-zone literature
+   scales with tree height H — for Australian shelterbelts 20 m or taller, that's up to ~400 m, well
+   within reach of CIBO's 80 m pixels. Reinstated as **Idea M**.
+2. A CIBO-calibrated, Sentinel-2-based 10 m downscaled biomass layer (added as **Idea N**) would
+   extend Idea M to shorter shelterbelts too, where the benefit zone is sub-pixel at 80 m.
+3. The SILO data Idea D needs is already local at `/g/data/xe2/datasets/Climate_SILO` (146 GB,
+   national daily grids, 1889–2025, includes a ready-made SPEI drought index) — **no new Snowflake
+   pull or Duo push needed**, contrary to what this report originally said.
+4. "SILO is more accurate than BARRA for rainfall" was overstated — the archived investigation's
+   r=0.17 finding shows *disagreement*, not that SILO is validated ground truth; SILO is simply
+   what AgriWebb's own pipeline happens to use. Idea D now treats the rain-source choice as a
+   robustness axis, not a settled preference.
+5. Ideas E and F are far cheaper than assessed: national 10 m category rasters covering all
+   Australian agricultural regions **already exist** on disk (confirmed:
+   `/scratch/xe2/cb8590/gch_v2_ag_indices/`, 148 tiles, `merged_shelter_categories.tif` +
+   `merged_shelter_distances.tif` + `merged_opportunities.tif`, generated 2026-08-26; a
+   `linear_categories` national/by-state summary also exists, dated May 2026, implying the
+   underlying rasters exist too though their current path needs confirming). This turns E/F from
+   "new raster engineering" into "mostly a zonal join against AgriWebb paddock polygons" — the
+   same pattern as the archived investigation's own `extract_zonal_layer.py`.
 
 **Adaptation note.** This skill's template (Phases 5/6) assumes ML/GPU research with pilot
 training runs. This project is observational statistics on Snowflake + remote-sensing data —
@@ -43,10 +66,11 @@ how several ideas should be read:
   ([Baker et al. 2021](https://consensus.app/papers/details/f4c659db29015e7db56bc552b2796fd7/)).
   Both report **smaller-than-expected, wind-direction- and season-gated effects** — a useful
   calibration on expected effect size, and a warning that averaging over a whole growing season
-  or ignoring wind direction will wash the effect out. Critically, this literature also confirms
-  the mechanism operates at spatial scales (roughly 1H–20H, tens of metres) well below the CIBO
-  product's 80 m pixel — a hard resolution constraint on any idea that tries to resolve the
-  within-paddock profile directly (kills Idea 9 below as originally framed).
+  or ignoring wind direction will wash the effect out. This literature also gives the mechanism's
+  spatial scale as roughly 1H–20H (H = shelterbelt height) — **note this scales with tree height,
+  not a fixed distance**: for Australia's taller shelterbelts (20 m+ eucalypts), 20H reaches ~400 m,
+  which CIBO's 80 m pixel can resolve into several bands. Only short shelterbelts (H below ~15–20 m,
+  giving a 20H benefit zone under ~1 pixel) are sub-pixel at 80 m. See Idea M.
 - **No prior work tests whether graziers preferentially allocate treed paddocks to
   vulnerable/breeding stock as an administrative-data pattern** — the closest literature
   (Alexander et al. 1979, Broster et al. 2016, Lynch et al. 1976/1977/1980) is all fine-scale GPS/
@@ -113,19 +137,29 @@ how several ideas should be read:
   WetPeriod_t) + e_it` with **paddock** fixed effects (not just property) — cover is
   time-invariant so it drops out and the interaction is the entire estimand, absorbing every
   time-invariant confounder (soil, terrain, land quality, infrastructure distance) that the
-  archived mortality investigation spent five stages ruling out one at a time. Continuous version
-  using SILO rainfall anomalies as a robustness check (SILO preferred over BARRA for rainfall,
-  per the archived investigation's own r=0.17 BARRA-rain finding).
+  archived mortality investigation spent five stages ruling out one at a time. `DroughtPeriod`
+  can be defined directly from **SPEI** (already computed in the local SILO archive, see below)
+  rather than hand-picking known drought years — a more principled, replicable period definition
+  than the brainstorm's original "2018-19 drought vs. 2020-22 La Niña" framing.
+- **Data note (corrected)**: the SILO variables this needs (`daily_rain`, `max_temp`, `min_temp`,
+  `vp`, `spei01`, etc.) are **already local**: `/g/data/xe2/datasets/Climate_SILO/`, national daily
+  grids, 1889–2025, 146 GB, no Snowflake pull or Duo push required. On the BARRA-vs-SILO choice:
+  the archived investigation's r=0.17 rain-agreement finding shows the two *disagree*, not that
+  SILO is validated ground truth — SILO is simply the source AgriWebb's own `AW_PADDOCKS_CLIMATE`
+  happens to be built from. Treat rain-source choice as a **robustness axis** (run with both,
+  report if the interaction sign/magnitude is sensitive to the choice) rather than picking one on
+  the assumption it's more accurate.
 - **Contribution**: empirical, with the strongest identification of any idea here, plus direct
   explanatory relevance (if cover is drought-protective for feed, that's hard to square with a
   starvation-mediated mortality story).
 - **Risk**: LOW-MEDIUM — good power from a 10-year national panel and large real climate shocks;
   main risk is the narrow `cover_pp10` dose range (median ~3%) limiting resolution of the
   interaction.
-- **Effort**: several days — the largest data pull of the near-term ideas (multi-year SILO +
-  TSDM), and needs care defining climate periods per property since droughts aren't national.
+- **Effort**: a day or two, not several — the climate data is already on disk (no new pull), so
+  the remaining cost is paddock-level extraction from the SILO NetCDF grids, joining to the TSDM
+  panel, and defining climate periods per property (since droughts aren't national).
 
-### Tier 3 — leverages the `shelterbelts` sibling repo specifically (higher engineering cost, highest novelty/impact)
+### Tier 3 — leverages the `shelterbelts` sibling repo specifically (highest novelty/impact — and, per correction #5, cheaper than first assessed: national 10 m category rasters already exist)
 
 #### Idea E: Linear shelterbelt vs. non-linear remnant bush, at equal cover
 - **Hypothesis**: a planted linear windbreak and a blocky remnant-bush patch are agronomically
@@ -136,15 +170,19 @@ how several ideas should be read:
   cover-mortality association**: re-fit the archived mortality model with the same linear/blocky
   split, and if the wrong-signed result is carried entirely by blocky remnant patches, eight
   refuted explanations become one confirmed one.
-- **Minimum analysis**: run `shelterbelts`' `patch_metrics.py` (ellipse+skeleton length/width
-  classifier) over the AgriWebb paddock footprints to produce `cover_linear` / `cover_blocky`;
-  regress TSDM on both (property FE) and test coefficient equality; repeat on the archived
+- **Minimum analysis**: zonal-extract `cover_linear` / `cover_blocky` per AgriWebb paddock from
+  the already-computed national 10 m category rasters (a `linear_categories`-style product exists
+  nationally — a by-state/global summary of it is at `/scratch/xe2/cb8590/linear_categories_stats/`,
+  dated May 2026; confirm the current merged-tile path before use, it may have been regenerated
+  since). Regress TSDM on both (property FE) and test coefficient equality; repeat on the archived
   mortality outcome.
 - **Contribution**: explanatory (best shot at the central open puzzle) + empirical.
-- **Risk**: MEDIUM — patch classification will be noisy for small patches and needs a threshold
-  sensitivity sweep; "remnant vs. planted" is only inferable from shape, not ground truth.
-- **Effort**: several days — the main cost is running the sibling repo's raster pipeline over a
-  new region (AgriWebb paddocks), not the regression itself.
+- **Risk (revised down)**: MEDIUM → **LOW-MEDIUM**. Patch classification will still be noisy for
+  small patches and needs a threshold sensitivity sweep, and "remnant vs. planted" is only
+  inferable from shape — but the classification itself doesn't need to be built or run fresh.
+- **Effort (revised down)**: a day or two — the task is now a zonal join against existing national
+  rasters (the same pattern as the archived investigation's `extract_zonal_layer.py`), not running
+  the sibling repo's raster pipeline from scratch.
 
 #### Idea F: Wind-direction-aware sheltered fraction vs. raw cover
 - **Hypothesis**: light competition is direction-agnostic (depends only on canopy amount);
@@ -154,15 +192,22 @@ how several ideas should be read:
   is microclimatic; if only raw cover matters, it's competition. Barrier orientation relative to
   wind is close to arbitrary with respect to land quality, making this an unusually clean natural
   comparison.
+- **Data confirmed to already exist**: `/scratch/xe2/cb8590/gch_v2_ag_indices/` contains
+  `merged_shelter_categories.tif`, `merged_shelter_distances.tif` and `merged_opportunities.tif`
+  as 148 tiles covering agricultural Australia at 10 m, generated 2026-08-26 (multiple wind-method
+  variants available: `indices_default_windmethod`, `indices_less_windmethod`, etc.). No new
+  classification run needed — this is a zonal extraction against AgriWebb paddock footprints.
 - **Minimum analysis**: horse-race regression, `TSDM ~ cover + sheltered_frac + property FE`,
   reporting both coefficients and each term's partial R². Seasonal variant (prevailing wind shifts
   between seasons on fixed geometry) is the fallback if cover and sheltered fraction turn out too
   correlated to separate.
 - **Contribution**: methodological (a reusable, mechanism-motivated shelter covariate that
   upgrades what the archived mortality study used) + explanatory.
-- **Risk**: MEDIUM-HIGH — depends on cover/sheltered-fraction having enough independent variation;
-  shares raster infrastructure with Idea E so is naturally run alongside it.
-- **Effort**: several days.
+- **Risk (revised down)**: MEDIUM-HIGH → **MEDIUM** — the remaining risk is purely statistical
+  (does cover/sheltered-fraction have enough independent variation to separate), not
+  data-availability risk.
+- **Effort (revised down)**: a day or two — zonal extraction against an existing national raster,
+  shares the same paddock-footprint join as Idea E.
 
 #### Idea G: Is `cover_pp10` a sufficient statistic? A specification-curve check
 - **Hypothesis**: the archived investigation's plain cover fraction may be a biased summary
@@ -176,6 +221,42 @@ how several ideas should be read:
   write-up alongside the mortality work.
 - **Risk**: MEDIUM — entirely dependent on E/F existing first.
 - **Effort**: a day once Ideas E/F's layers exist.
+
+#### Idea M: Height-scaled windbreak exposure profile (reinstated — see correction #1)
+- **Hypothesis**: paddocks whose area composition sits mostly in the beneficial 3H–20H band (not
+  the 0–1H competition band) will show higher TSDM, where H is the *local* shelterbelt height, not
+  a fixed constant. For a 20 m+ eucalypt belt this beneficial band extends to ~400–600 m — resolvable
+  across several of CIBO's 80 m pixels, unlike for a short (2–5 m) hedgerow where the whole profile
+  is sub-pixel.
+- **Minimum analysis**: per shelterbelt, get height from the existing 1 m canopy-height data (used
+  throughout the archived investigation); use the already-computed `merged_shelter_distances.tif`
+  (per correction #5) as the distance-to-shelter input rather than building a custom distance
+  transform; bin each paddock's area into H-multiple bands (0–1H, 1–3H, 3–20H, >20H) using the
+  paddock's own dominant shelterbelt height; regress TSDM on the banded area shares (property FE)
+  and compare against the scalar-cover model on the same rows.
+- **Contribution**: methodological (a physically motivated, height-aware shelter covariate) +
+  empirical — tests an established small-plot mechanism at commercial scale, which the lit review
+  found essentially no one has done.
+- **Risk**: MEDIUM — only resolvable for paddocks with tall enough shelterbelts; short-hedgerow
+  paddocks need Idea N's finer-resolution layer instead, or should be excluded/flagged.
+- **Effort**: a few days — mostly the per-paddock dominant-height lookup and banding logic; the
+  distance layer and TSDM data both already exist.
+
+#### Idea N: CIBO-calibrated 10 m Sentinel-2 biomass downscaling (new — user suggestion)
+- **Hypothesis**: a Sentinel-2 vegetation-index-based biomass proxy, calibrated against CIBO's 80 m
+  TSDM within the relevant AgriWebb paddock polygons, can resolve biomass at 10 m — fine enough to
+  make Idea M's H-banded exposure profile testable even for shorter shelterbelts where the 20H
+  benefit zone is well under 80 m.
+- **Minimum analysis**: for paddocks/times with valid CIBO TSDM, fit a calibration (e.g. NDVI/SAVI
+  → TSDM, following the same approach as the lit review's remote-sensing-biomass papers, several of
+  which report Australian R²≈0.6–0.86) at 10 m Sentinel-2 resolution within each paddock; validate
+  against held-out CIBO pixels before trusting the downscaled product for anything else.
+- **Contribution**: methodological — a reusable higher-resolution biomass layer, useful beyond this
+  one question if it validates.
+- **Risk**: MEDIUM-HIGH — calibration transfer (does an 80 m-fit relationship hold at 10 m?) is the
+  open question the lit review's own "green vs. total can flip sign" caution applies to directly.
+- **Effort**: several days, and best treated as an enabling sub-project for Idea M rather than a
+  standalone deliverable — do only if Idea M's tall-shelterbelt-only version looks worth extending.
 
 ## Sequenced Follow-Ons (good ideas, deliberately not in the near-term list)
 
@@ -210,30 +291,40 @@ how several ideas should be read:
 
 | Idea | Reason eliminated |
 |---|---|
-| H-height-banded edge-exposure profile (distance-to-canopy-edge in multiples of tree height H) | The windbreak literature confirms the mechanism operates over roughly 1H–20H, i.e. tens of metres — well below the CIBO product's confirmed 80 m pixel resolution (Cleugh et al. 2002; Baker et al. 2021). Not resolvable with the biomass data this project actually has access to; revisit only if a finer-resolution biomass product surfaces. |
 | Paddock-role assignment (do treed paddocks get assigned to lambing/breeding stock?) | Same crippled single-year species-stocking data problem as Idea L's mortality half. Kept the cheap, ungated destocked-paddock-months half as Idea C instead. |
 
-## Suggested Execution Order
+*(The H-height-banded edge-exposure idea was previously listed here as eliminated on the
+assumption that its 1H–20H mechanism was always sub-pixel at CIBO's 80 m resolution. That assumed
+a fixed, short H — wrong for Australia's taller shelterbelts. Reinstated as Idea M above.)*
+
+## Suggested Execution Order (revised — E/F/D all cheaper than first assessed)
 
 1. **Idea A** (contamination diagnostic, hours) — go/no-go gate for everything else.
 2. **Idea B + C** (triptych + placebo + destocked-paddock robustness, ~1 day) — establishes an
    honest baseline effect size, or a defensible null.
-3. **Idea D** (drought/wet-period paddock-FE interaction, several days) — the strongest causal
-   design, now literature-supported rather than speculative.
-4. **Ideas E + F in parallel** (linear-vs-blocky, wind-sheltered fraction — several days,
-   shared raster infrastructure from the `shelterbelts` repo) — the highest-impact ideas, aimed
-   squarely at resolving the archived mortality puzzle.
-5. **Idea G** (spec-curve validity check), then **Idea K** (mediation) once B/D/E have produced a
-   signed effect worth explaining or mediating.
+3. **Ideas D, E, F** — now roughly comparable effort (a day or two each, all using data already
+   on disk, no new Duo push required) rather than D being cheap and E/F expensive. Worth running
+   together rather than strictly sequentially: D is the strongest causal design (paddock FE
+   drought interaction); E and F are the highest-impact for resolving the archived mortality
+   puzzle and share the same paddock-footprint zonal-join step against the pre-computed national
+   rasters.
+4. **Idea G** (spec-curve validity check) once E/F exist, then **Idea K** (mediation) once
+   B/D/E have produced a signed effect worth explaining or mediating.
+5. **Idea M** (height-scaled exposure) as a natural extension once E/F's paddock-footprint
+   zonal-join infrastructure exists — reuses the same join, adds the height-banding step. **Idea N**
+   (Sentinel-2 downscaling) only if M's tall-shelterbelt-only version looks worth extending to
+   shorter belts.
 6. H, I, J, L as bandwidth allows — none are blocking.
 
 ## Next Steps
 
 - [ ] Pick a starting idea (or accept the suggested order) and hand off to `experiment-design` for
       a detailed block-by-block plan, then `deploy-experiment` to run it.
-- [ ] Ideas E/F/G require running the `shelterbelts` repo's classification pipeline over the
-      AgriWebb paddock footprints — this is new engineering, not a data pull, and should be scoped
-      explicitly in `experiment-design` rather than assumed.
-- [ ] Idea D's SILO pull is a new, large (national, ~21.8 GB already-seen-scale) Snowflake table
-      read — chunked/filtered locally per this project's established pattern, one more Duo push
-      when the user is next available.
+- [ ] Ideas E/F (and M) need the **current, exact paths** to the national category rasters
+      confirmed before use — `/scratch/xe2/cb8590/gch_v2_ag_indices/` is confirmed current
+      (2026-08-26) for shelter categories/distances/opportunities; the `linear_categories`
+      product's current location should be confirmed with the user (the stats summary found is
+      from May 2026 and may predate a later regeneration, per the pattern seen with the shelter
+      categories run). This is a path-confirmation task, not new engineering.
+- [ ] Idea D needs no new pull — `/g/data/xe2/datasets/Climate_SILO` already has everything
+      required. No Duo push needed for this idea at all.
