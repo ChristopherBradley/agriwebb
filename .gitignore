@@ -1,0 +1,28 @@
+# ============================================================
+# SENSITIVE — AgriWebb Snowflake credentials + beta-farm operational data
+# (real growers' paddock boundaries/crop types/yields; access is under an
+# AgriWebb research agreement)
+# ============================================================
+credentials.py
+data/
+
+# ---- Any figure that plots site coordinates ----
+output/figures/*_map_*.png
+
+# ---- PBS job logs ----
+*.o[0-9]*
+*.e[0-9]*
+
+# ---- Machine-local settings (paths differ per machine; not shared state) ----
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# ---- Python / OS cruft ----
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
