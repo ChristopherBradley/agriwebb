@@ -172,9 +172,9 @@ Scored `Novelty × 0.4 + Feasibility × 0.35 + Impact × 0.25` (each 1–10).
 
 | Rank | Gap | Dimension | Novelty | Feasibility | Impact | Score |
 |---|---|---|---|---|---|---|
-| 1 | **Paddock-scale, multi-year test of tree-cover fraction against satellite-derived pasture biomass (TSDM), across the full beta-farm panel** | Methodological / Data | 9 | 8 | 8 | **8.40** |
+| 1 | **Paddock-scale, multi-year test of tree-cover fraction against satellite-derived pasture biomass (TSDM), across the full beta-farm panel** | Methodological / Data | 9 | 9 | 8 | **8.75** |
 | 2 | **Heat-stress case-crossover mirroring the existing cold-stress (B6) design** — THI built from `AW_PADDOCKS_CLIMATE`, same `run_coldstress_casecrossover.py` machinery, `chill × cover` replaced with `heat × cover` | Validation / Methodological | 7 | 9 | 8 | **7.95** |
-| 3 | **Liveweight gain (ADG) against tree cover**, using `ADG_*`/`WEIGH_RECORD_*` views not yet schema-probed | Data / Methodological | 6 | 6 | 7 | **6.25** |
+| 3 | **Liveweight gain (ADG) against tree cover**, using `ADG_*`/`WEIGH_RECORD_*` views | Data / Methodological | 6 | 4 | 7 | **5.55** |
 | 4 | **Green-vs-total biomass definitional check** before any biomass result is trusted (fold into gap 1 as a mandatory diagnostic, not a standalone project) | Validation | 3 | 9 | 6 | **5.85** |
 | 5 | **Tree structure (arrangement, species, age), not just cover fraction, as the true moderator** | Methodological | 6 | 4 | 5 | **5.05** |
 
@@ -185,16 +185,34 @@ availability?) behind the whole shelterbelt story. Gap 2 (heat-stress deaths) sc
 on a different profile: lower novelty (case-crossover-for-heat-mortality is established in dairy
 literature) but the highest feasibility by a clear margin, since it reuses this project's own
 existing case-crossover code and the already-pulled `AW_PADDOCKS_CLIMATE` table outright. Gap 3
-(weight gain) is the weakest of the three ideas floated at the end of Stage 5 — real literature
-support, but lower feasibility (unprobed schema, likely a fresh Duo-gated pull) and a noisier,
-more confounded outcome than death. Gaps 4–5 are refinements/diagnostics that should attach to
-whichever of 1–3 gets picked, not stand alone.
+(weight gain) fell further behind once its schema was actually probed (see below) — it is the
+weakest of the three ideas floated at the end of Stage 5. Gaps 4–5 are refinements/diagnostics
+that should attach to whichever of 1–3 gets picked, not stand alone.
 
-**Snowflake tables already identified as relevant** (from schema probes run in the archived
-Stage 3 investigation, not a fresh pull): `PADDOCK_SOURCE.BETA_TSDM_80X80`,
-`CIBO_HISTORICAL_TSDM_80X80`(`_V3`), `MANUAL_TSDM_80X80`, `PASTURE_GROWTH_RATE_RECORD` (gap 1);
-`PADDOCK_SOURCE.AW_PADDOCKS_CLIMATE` already has `MAX_TEMP`/`RH_TMAX`/`RH_TMIN` (gap 2, no new pull
-needed for the index itself); `LIVESTOCK_SOURCE.ADG_FARM`/`ADG_GLOBAL`/`ADG_REGION`/etc. and
-`WEIGH_RECORD_CLEANED`/`WEIGH_RECORD_MOB`/`WEIGH_RECORD_IAM`/`WEIGH_RECORD_SPANS` (gap 3) — none of
-these three groups have been column-level schema-probed yet; that is the next concrete step this
-review feeds into.
+**Update, 2026-08-27 (post-lit-review schema probe, one Snowflake connection, one Duo push):**
+`PADDOCK_SOURCE.CIBO_HISTORICAL_TSDM_80X80_V3` and `LIVESTOCK_SOURCE.WEIGH_RECORD_SPANS`/`ADG_*`
+were column-probed and coverage-checked directly (`output/data-scoping/`). This *raised* gap 1's
+feasibility and *lowered* gap 3's:
+
+- **Biomass (gap 1) confirmed strong.** `CIBO_HISTORICAL_TSDM_80X80_V3` is national, paddock-level
+  (`ENCRYPTED_PADDOCK_ID` on every row — no attribution join needed), spans **2017-01-05 to
+  2026-08-26** (533,552 paddocks, 373M rows nationally) and is actively maintained (batch files
+  last modified 2026-08-11). It separates `SUM_TSDM`/`MEAN_TSDM` from `..._GREEN_TSDM` and
+  `..._DRY_TSDM`, so the green-vs-total measurement caveat (gap 4) can be checked directly rather
+  than assumed. The smaller, plaintext-ID `BETA_TSDM_80X80` view is a trap of the same shape as
+  Stage 5's `ANIMAL_LOAD_PER_PADDOCK_DAILY` finding — only **544 paddocks** (a small fraction of
+  the ~6,800–9,500-paddock beta cohort used elsewhere in this project) and **stale since
+  2025-03-29** — use the national `_V3` table filtered locally, not the beta convenience view.
+- **Weight gain (gap 3) has a real, previously-unknown structural problem.** None of
+  `WEIGH_RECORD_SPANS`, `WEIGH_RECORD_CLEANED`, `ADG_FARM`, or `ADG_SINGLE` carry a `PADDOCK_ID` —
+  weight is recorded per animal/farm, not per paddock. `WEIGH_RECORD_SPANS` does usefully carry a
+  pre-computed per-animal `ADG` plus `SEX` and `AGE_MONTHS` (the only sex field found anywhere in
+  this project's Snowflake access so far), but attributing a weigh-to-weigh span to "the paddock(s)
+  this animal grazed" would need the same occupancy-join machinery as
+  `attribute_deaths_to_paddocks.py`, complicated further by animals plausibly changing paddocks
+  mid-span (spans of 12–70+ days seen in the sample). `ADG_FARM`/`ADG_SINGLE` are pre-aggregated at
+  the farm level only, too coarse for a within-property paddock-cover test (the design this
+  project's own `EXPERIMENT_PLAN.md` deliberately chose over pooled between-farm comparisons).
+
+Full column lists and 5-row samples: `output/data-scoping/biomass_weight_schema_probe.json`;
+coverage check: `output/data-scoping/tsdm_coverage_check.json`.

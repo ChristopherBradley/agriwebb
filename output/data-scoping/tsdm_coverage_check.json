@@ -1,0 +1,14 @@
+{
+  "beta_tsdm_range": {
+    "MIN_DATE": "2017-01-05",
+    "MAX_DATE": "2025-03-29",
+    "N_PADDOCKS": "544",
+    "N_ROWS": "381617"
+  },
+  "cibo_v3_range": {
+    "MIN_DATE": "2017-01-05",
+    "MAX_DATE": "2026-08-26",
+    "N_PADDOCKS": "533552",
+    "N_ROWS": "373367212"
+  }
+}
