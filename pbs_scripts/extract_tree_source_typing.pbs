@@ -1,0 +1,25 @@
+#!/bin/bash
+# Revision 3, R023 (Block 0.5d). Tree-source typing (linear/deliberate shelterbelt vs. non-linear/
+# core remnant bush) for all ~9,280 beta paddocks, from indices_default_windmethod's pre-merged
+# per-region categorical rasters (148 files total, unlike GCH v2's 213k tiles) -- lighter per-paddock
+# work than R022 (no distance transform, no multi-tile merge), so starting at 8GB rather than R022's
+# eventual 16GB. Checkpointed/resumable regardless (same class of job, same accepted operational
+# pattern as R022/compute_canopy_distance_zones.pbs): a walltime cutoff or OOM just means re-qsub.
+#   qsub pbs_scripts/extract_tree_source_typing.pbs
+#PBS -N tree_source_typing
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=02:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+export GDAL_NUM_THREADS=1
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/extract_tree_source_typing.py

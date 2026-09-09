@@ -1,0 +1,33 @@
+#!/bin/bash
+# Revision 3, R022 (Block 0.5c). National directional shelter exposure, all ~9,280 beta paddocks,
+# GCH v2-direct (fallback path after R021 found indices_multi_layer's absolute agreement was 63.6%,
+# below the 90% bar). Checkpointed/resumable: a walltime cutoff or OOM just means re-qsub, it picks
+# up from output/experiment/data/paddock_directional_shelter.parquet.
+#
+# 2026-09-02: first attempt at mem=8GB (matching compute_canopy_distance_zones.pbs, which this is
+# adapted from) was SIGKILL'd (exit 137) after 2,405/9,280 paddocks, RSS 8.56GB -- almost exactly
+# the same paddock count and RSS as that script's OWN documented first-attempt failure before its
+# GDAL_CACHEMAX=256 fix (already applied here from the start), so this looks like a residual
+# steady-growth leak (GDAL/rasterio handle accumulation across thousands of distinct tile opens,
+# not fixed by the cache-size cap alone) rather than a bug specific to this script's extra bearing
+# computation. Raising to 16GB is a real-evidence-based bump (not a guess) specifically to cut the
+# number of PBS queue-wait/resubmit cycles needed overnight, where wall-clock hours are the binding
+# constraint, not SU budget (2000 SU authorized, ~5 SU used across all jobs so far).
+#   qsub pbs_scripts/compute_directional_shelter_national.pbs
+#PBS -N directional_shelter_national
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=04:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+export GDAL_NUM_THREADS=1
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/compute_directional_shelter_national.py

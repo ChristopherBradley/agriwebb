@@ -1,0 +1,14 @@
+{
+  "started": "2026-09-07T12:21:27",
+  "LIVESTOCK_SOURCE.PADDOCK_DURATION_MOB": {
+    "n_rows": 375691,
+    "elapsed_s": 60.93266773223877,
+    "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/paddock_duration_mob_2026-09-07.csv"
+  },
+  "LIVESTOCK_SOURCE.PADDOCK_DURATION_IAM": {
+    "n_rows": 2234838,
+    "elapsed_s": 243.18946075439453,
+    "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/paddock_duration_iam_2026-09-07.csv"
+  },
+  "elapsed_s_total": 324.3543047904968
+}

@@ -1,0 +1,24 @@
+#!/bin/bash
+# Revision 3, R020: far-field anomaly leave-one-paddock-out diagnostic. Only reads 4 columns
+# (PADDOCK_ID, dist_bin, bearing_to_canopy_deg, evi) filtered to the two far distance bins from
+# shadow_pixel_scene_long.parquet, but that parquet has a known history of heavy memory use on this
+# project (full build+analysis needed 32GB) and a 100s interactive login-node attempt produced no
+# output -- moving to PBS rather than keep guessing interactively per this project's PBS-not-login
+# lesson. Sized at 16GB (below the full build's 32GB since this reads far fewer columns/rows) rather
+# than the default 4GB, based on that same file's real prior OOM history, not a guess.
+#   qsub pbs_scripts/diagnose_farfield_anomaly.pbs
+#PBS -N r020_farfield_diagnosis
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:20:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python3 -u src/agriwebb/diagnose_farfield_anomaly.py

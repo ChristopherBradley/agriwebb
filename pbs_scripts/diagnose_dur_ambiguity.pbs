@@ -1,0 +1,20 @@
+#!/bin/bash
+# Does PADDOCK_DURATION have the same overlapping-window ambiguity as PADDOCK_LOAD_HISTORIES?
+# See src/agriwebb/diagnose_dur_ambiguity.py docstring.
+#   qsub pbs_scripts/diagnose_dur_ambiguity.pbs
+#PBS -N diagnose_dur_ambiguity
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/diagnose_dur_ambiguity.py > output/data-scoping/diagnose_dur_ambiguity.log 2>&1

@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "sample": "1. archive counts (old RECORD_ID dedup)",
+      "n": 3985,
+      "deaths_head": 51609.0,
+      "coef": 0.20037898972974455,
+      "p": 1.0787937598129946e-31,
+      "RR_per_10pp": 1.2218657449894792
+    },
+    {
+      "sample": "2. corrected counts (pair key)",
+      "n": 3985,
+      "deaths_head": 93320.0,
+      "coef": 0.13432735773705762,
+      "p": 4.3476880997269354e-17,
+      "RR_per_10pp": 1.143767179402092
+    },
+    {
+      "sample": "3. + record-level exclusions",
+      "n": 3985,
+      "deaths_head": 73273.0,
+      "coef": 0.19898073448495968,
+      "p": 1.6547416471941443e-34,
+      "RR_per_10pp": 1.2201584586922964
+    },
+    {
+      "sample": "4. + paddock exclusions",
+      "n": 3908,
+      "deaths_head": 65752.0,
+      "coef": 0.19663243028480967,
+      "p": 3.8086516443785236e-33,
+      "RR_per_10pp": 1.2172965171287868
+    },
+    {
+      "sample": "5. + qualifying farms (analysis-ready)",
+      "n": 2521,
+      "deaths_head": 54317.0,
+      "coef": 0.29877598288354296,
+      "p": 1.1633994176741287e-51,
+      "RR_per_10pp": 1.348207568069599
+    }
+  ],
+  "caveat": "exposure and cover_pp10 unchanged from the archived analysis table; approximate reproduction of Stage 1's spec, read differences not levels"
+}

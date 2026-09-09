@@ -1,0 +1,24 @@
+#!/bin/bash
+# Step-3 pre-registration check: does the pre-registered NB model converge on the real panel,
+# is it calibrated under a within-farm permutation null, and what power does it have?
+# Fits ONLY permuted/thinned data -- never the real exposure.
+#   qsub -v DRAWS=200,CODING=three pbs_scripts/verify_model_machinery.pbs
+# CODING is one of three|binary|continuous -- the best-powered becomes primary.
+#PBS -N verify_model
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=03:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+C=${CODING:-three}
+python -u src/agriwebb/verify_model_machinery.py --draws ${DRAWS:-200} --coding $C \
+  > output/data-scoping/verify_model_machinery_$C.log 2>&1

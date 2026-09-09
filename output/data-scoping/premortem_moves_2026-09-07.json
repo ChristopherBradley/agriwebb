@@ -1,0 +1,83 @@
+{
+  "arrival_enrichment": [
+    {
+      "window_days": 0,
+      "share_of_deaths": 0.1799478616219263,
+      "share_of_death_head": 0.20555476054188132,
+      "share_of_occupancy_days": 0.051085793285333365,
+      "enrichment": 3.5224638798667534
+    },
+    {
+      "window_days": 1,
+      "share_of_deaths": 0.21411963644049883,
+      "share_of_death_head": 0.25330328181644723,
+      "share_of_occupancy_days": 0.0979124102789092,
+      "enrichment": 2.1868487950665965
+    },
+    {
+      "window_days": 3,
+      "share_of_deaths": 0.2582963432678081,
+      "share_of_death_head": 0.2895439801564587,
+      "share_of_occupancy_days": 0.1797323440853019,
+      "enrichment": 1.4371166446547836
+    },
+    {
+      "window_days": 7,
+      "share_of_deaths": 0.32854223913196645,
+      "share_of_death_head": 0.33280862430833813,
+      "share_of_occupancy_days": 0.3039519417803614,
+      "enrichment": 1.0809019255069416
+    },
+    {
+      "window_days": 14,
+      "share_of_deaths": 0.4343690551680406,
+      "share_of_death_head": 0.404860713604274,
+      "share_of_occupancy_days": 0.4503478231771816,
+      "enrichment": 0.964519051304808
+    },
+    {
+      "window_days": 30,
+      "share_of_deaths": 0.6231240752483619,
+      "share_of_death_head": 0.5489410417859187,
+      "share_of_occupancy_days": 0.6365394971095293,
+      "enrichment": 0.9789244470734563
+    }
+  ],
+  "special_destination": {
+    "within_1d": {
+      "deaths": 3039,
+      "special_paddock_share": 0.028956893715037842,
+      "comparison_deaths_beyond_window": 0.024116908732293347
+    },
+    "within_7d": {
+      "deaths": 4663,
+      "special_paddock_share": 0.02766459360926442,
+      "comparison_deaths_beyond_window": 0.023924449108079747
+    },
+    "within_30d": {
+      "deaths": 8844,
+      "special_paddock_share": 0.023857982813206693,
+      "comparison_deaths_beyond_window": 0.027294821461955505
+    },
+    "cohort_base_rate_special_paddocks": 0.03399852180339985
+  },
+  "disagreement_vs_same_day_arrival": {
+    "counts": {
+      "agree": {
+        "false": 10595,
+        "true": 1462
+      },
+      "disagree": {
+        "false": 473,
+        "true": 1007
+      }
+    },
+    "disagree_rate_same_day": 0.40785743215876874,
+    "disagree_rate_other": 0.04273581496205277
+  },
+  "provenance": {
+    "death_pull": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/death_records_mob_2026-09-07.csv",
+    "date": "2026-09-07",
+    "dedup_key": "(RECORD_ID, ID_MOB)"
+  }
+}

@@ -1,0 +1,20 @@
+#!/bin/bash
+# IAM per-paddock breakdown + mob/iam overlap -- see
+# src/agriwebb/attribute_deaths_iam_and_overlap.py docstring. Local CSVs only, normal queue.
+#   qsub pbs_scripts/attribute_deaths_iam_overlap.pbs
+#PBS -N death_iam_overlap
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:20:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/attribute_deaths_iam_and_overlap.py > output/data-scoping/attribute_deaths_iam_overlap.log 2>&1

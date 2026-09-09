@@ -1,0 +1,299 @@
+{
+  "date": "2026-09-09",
+  "thi_hot": 79,
+  "T1_denominator": {
+    "all year | hot | farm-days": {
+      "death_records": 556,
+      "death_head": 4202.0,
+      "pct_death_head": 4.0,
+      "pct_exposure": 5.4,
+      "enrichment": 0.746
+    },
+    "all year | hot | animal-days": {
+      "death_records": 556,
+      "death_head": 4202.0,
+      "pct_death_head": 4.0,
+      "pct_exposure": 4.4,
+      "enrichment": 0.911
+    },
+    "all year | hw3 | farm-days": {
+      "death_records": 243,
+      "death_head": 943.0,
+      "pct_death_head": 0.9,
+      "pct_exposure": 2.6,
+      "enrichment": 0.345
+    },
+    "all year | hw3 | animal-days": {
+      "death_records": 243,
+      "death_head": 943.0,
+      "pct_death_head": 0.9,
+      "pct_exposure": 1.7,
+      "enrichment": 0.523
+    },
+    "summer | hot | farm-days": {
+      "death_records": 489,
+      "death_head": 3817.0,
+      "pct_death_head": 14.8,
+      "pct_exposure": 18.4,
+      "enrichment": 0.802
+    },
+    "summer | hot | animal-days": {
+      "death_records": 489,
+      "death_head": 3817.0,
+      "pct_death_head": 14.8,
+      "pct_exposure": 13.6,
+      "enrichment": 1.087
+    },
+    "summer | hw3 | farm-days": {
+      "death_records": 206,
+      "death_head": 811.0,
+      "pct_death_head": 3.1,
+      "pct_exposure": 8.9,
+      "enrichment": 0.352
+    },
+    "summer | hw3 | animal-days": {
+      "death_records": 206,
+      "death_head": 811.0,
+      "pct_death_head": 3.1,
+      "pct_exposure": 5.1,
+      "enrichment": 0.614
+    }
+  },
+  "T1_stocking_on_hot_days": {
+    "mean_head_hot": 6263.3,
+    "mean_head_not_hot": 7680.7,
+    "summer_mean_head_hot": 6577.8,
+    "summer_mean_head_not_hot": 9302.4
+  },
+  "T2_movement_negative_control": {
+    "all year | hot | MOVES (records)": {
+      "death_records": 16047,
+      "death_head": 16047.0,
+      "pct_death_head": 5.6,
+      "pct_exposure": 4.4,
+      "enrichment": 1.264
+    },
+    "all year | hot | DEATHS (head)": {
+      "death_records": 556,
+      "death_head": 4202.0,
+      "pct_death_head": 4.0,
+      "pct_exposure": 4.4,
+      "enrichment": 0.911
+    },
+    "all year | hw3 | MOVES (records)": {
+      "death_records": 7779,
+      "death_head": 7779.0,
+      "pct_death_head": 2.7,
+      "pct_exposure": 1.7,
+      "enrichment": 1.568
+    },
+    "all year | hw3 | DEATHS (head)": {
+      "death_records": 243,
+      "death_head": 943.0,
+      "pct_death_head": 0.9,
+      "pct_exposure": 1.7,
+      "enrichment": 0.523
+    },
+    "summer | hot | MOVES (records)": {
+      "death_records": 12970,
+      "death_head": 12970.0,
+      "pct_death_head": 20.0,
+      "pct_exposure": 13.6,
+      "enrichment": 1.475
+    },
+    "summer | hot | DEATHS (head)": {
+      "death_records": 489,
+      "death_head": 3817.0,
+      "pct_death_head": 14.8,
+      "pct_exposure": 13.6,
+      "enrichment": 1.087
+    },
+    "summer | hw3 | MOVES (records)": {
+      "death_records": 6273,
+      "death_head": 6273.0,
+      "pct_death_head": 9.7,
+      "pct_exposure": 5.1,
+      "enrichment": 1.894
+    },
+    "summer | hw3 | DEATHS (head)": {
+      "death_records": 206,
+      "death_head": 811.0,
+      "pct_death_head": 3.1,
+      "pct_exposure": 5.1,
+      "enrichment": 0.614
+    }
+  },
+  "T2_weekday_share": {
+    "moves": {
+      "0": 0.179,
+      "1": 0.179,
+      "2": 0.175,
+      "3": 0.172,
+      "4": 0.141,
+      "5": 0.055,
+      "6": 0.099
+    },
+    "death_head": {
+      "0": 0.144,
+      "1": 0.18,
+      "2": 0.204,
+      "3": 0.175,
+      "4": 0.171,
+      "5": 0.052,
+      "6": 0.075
+    },
+    "farm_days": {
+      "0": 0.143,
+      "1": 0.143,
+      "2": 0.143,
+      "3": 0.143,
+      "4": 0.143,
+      "5": 0.143,
+      "6": 0.143
+    }
+  },
+  "T2_weekdays_only": {
+    "hot": {
+      "death_records": 448,
+      "death_head": 3348.0,
+      "pct_death_head": 3.7,
+      "pct_exposure": 4.4,
+      "enrichment": 0.844
+    },
+    "hw3": {
+      "death_records": 176,
+      "death_head": 675.0,
+      "pct_death_head": 0.7,
+      "pct_exposure": 1.7,
+      "enrichment": 0.431
+    }
+  },
+  "T3_farm_composition": {
+    "sheep_dominant": 27,
+    "cattle_dominant": 6,
+    "mixed": 4
+  },
+  "T3_by_farm_species_class": {
+    "sheep_dominant": {
+      "hot": {
+        "death_records": 347,
+        "death_head": 2933.0,
+        "pct_death_head": 3.4,
+        "pct_exposure": 3.6,
+        "enrichment": 0.935
+      },
+      "hw3": {
+        "death_records": 89,
+        "death_head": 552.0,
+        "pct_death_head": 0.6,
+        "pct_exposure": 1.1,
+        "enrichment": 0.594
+      },
+      "n_farms": 27
+    },
+    "cattle_dominant": {
+      "hot": {
+        "death_records": 135,
+        "death_head": 660.0,
+        "pct_death_head": 55.9,
+        "pct_exposure": 23.2,
+        "enrichment": 2.411
+      },
+      "hw3": {
+        "death_records": 113,
+        "death_head": 320.0,
+        "pct_death_head": 27.1,
+        "pct_exposure": 16.8,
+        "enrichment": 1.617
+      },
+      "n_farms": 6
+    },
+    "mixed": {
+      "hot": {
+        "death_records": 21,
+        "death_head": 127.0,
+        "pct_death_head": 3.8,
+        "pct_exposure": 4.2,
+        "enrichment": 0.915
+      },
+      "hw3": {
+        "death_records": 9,
+        "death_head": 17.0,
+        "pct_death_head": 0.5,
+        "pct_exposure": 0.8,
+        "enrichment": 0.641
+      },
+      "n_farms": 4
+    }
+  },
+  "T3_farm_month_by_hot_days": {
+    "Sheep": {
+      "0 hot days": {
+        "farm_months": 790.0,
+        "deaths": 31301.0,
+        "animal_days": 182859025.0,
+        "deaths_per_1000_ad": 0.1712
+      },
+      "1-2": {
+        "farm_months": 117.0,
+        "deaths": 3467.0,
+        "animal_days": 31123749.0,
+        "deaths_per_1000_ad": 0.1114
+      },
+      "3-5": {
+        "farm_months": 90.0,
+        "deaths": 1806.0,
+        "animal_days": 23636787.0,
+        "deaths_per_1000_ad": 0.0764
+      },
+      "6+": {
+        "farm_months": 129.0,
+        "deaths": 2457.0,
+        "animal_days": 24623814.0,
+        "deaths_per_1000_ad": 0.0998
+      }
+    },
+    "Cattle": {
+      "0 hot days": {
+        "farm_months": 836.0,
+        "deaths": 929.0,
+        "animal_days": 23229269.0,
+        "deaths_per_1000_ad": 0.04
+      },
+      "1-2": {
+        "farm_months": 126.0,
+        "deaths": 106.0,
+        "animal_days": 3656304.0,
+        "deaths_per_1000_ad": 0.029
+      },
+      "3-5": {
+        "farm_months": 85.0,
+        "deaths": 292.0,
+        "animal_days": 2910068.0,
+        "deaths_per_1000_ad": 0.1003
+      },
+      "6+": {
+        "farm_months": 130.0,
+        "deaths": 231.0,
+        "animal_days": 6350581.0,
+        "deaths_per_1000_ad": 0.0364
+      }
+    }
+  },
+  "T4_within_farm_month": {
+    "hot": {
+      "strata_with_exposure": 558,
+      "observed_head": 4183.0,
+      "expected_head": 4145.3,
+      "O/E": 1.009,
+      "O/E_records": 0.887
+    },
+    "hw3": {
+      "strata_with_exposure": 281,
+      "observed_head": 936.0,
+      "expected_head": 1446.2,
+      "O/E": 0.647,
+      "O/E_records": 0.916
+    }
+  }
+}

@@ -1,0 +1,22 @@
+#!/bin/bash
+# Sentinel-2 pull for the 30-paddock tree-shadow-distance pilot (Idea N follow-up, 2026-08-31;
+# scoped down from an initial 200 after the first full-scale attempt wasted a job on an untested
+# bug -- run download_sentinel2_shadow_pilot_smoketest.pbs first and confirm it succeeds).
+# One .nc file per paddock in /scratch/xe2/cb8590/agriwebb_shadow_pilot/sentinel2, skipped on
+# resume if already present -- a walltime cutoff just means re-qsub.
+#   qsub pbs_scripts/download_sentinel2_shadow_pilot.pbs
+#PBS -N s2_shadow_pilot
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=10:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/download_sentinel2_shadow_pilot.py

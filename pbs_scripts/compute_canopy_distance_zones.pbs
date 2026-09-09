@@ -1,0 +1,23 @@
+#!/bin/bash
+# Per-paddock distance-from-canopy zones for the B0.4 artefact follow-up (2026-08-30).
+# Reads /scratch/xe2/cb8590/Global_Canopy_Height_v2 tiles + beta paddock WKT, writes
+# output/experiment/data/paddock_canopy_distance_zones.parquet. Script is checkpointed/resumable
+# (writes every 200 paddocks, skips already-done IDs) so a walltime cutoff just means re-qsub.
+#   qsub pbs_scripts/compute_canopy_distance_zones.pbs
+#PBS -N canopy_dist_zones
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=04:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+export GDAL_NUM_THREADS=1
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/compute_canopy_distance_zones.py

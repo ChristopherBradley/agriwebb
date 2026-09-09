@@ -1,0 +1,22 @@
+#!/bin/bash
+# Re-run death->paddock attribution from RECORD_ID-deduplicated inputs -- see
+# src/agriwebb/attribute_deaths_to_paddocks_corrected.py docstring. Local CSVs only, no
+# Snowflake/internet needed, so normal queue is fine. paddock_load_histories is 678MB/2.66M
+# rows and OOM-killed on the login node interactively -- give this real headroom.
+#   qsub pbs_scripts/attribute_deaths_corrected.pbs
+#PBS -N death_attr_corrected
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:20:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/attribute_deaths_to_paddocks_corrected.py > output/data-scoping/attribute_deaths_corrected.log 2>&1

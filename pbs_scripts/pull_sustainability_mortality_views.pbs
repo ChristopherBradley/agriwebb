@@ -1,0 +1,22 @@
+#!/bin/bash
+# Snowflake pull -> copyq (the normal queue has no internet route to Snowflake). The Duo push
+# fires the moment connect() runs, so stdout is redirected to a file on /g/data that can be
+# tailed live from the login node -- PBS's own -o staging only copies back at job completion.
+#   qsub pbs_scripts/pull_sustainability_mortality_views.pbs
+#PBS -N sustain_mortality_pull
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=06:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/pull_sustainability_mortality_views.py \
+  > output/data-scoping/pull_sustainability_live.log 2>&1

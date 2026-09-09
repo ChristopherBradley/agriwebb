@@ -1,0 +1,21 @@
+#!/bin/bash
+# Correctness check ONLY -- runs the real production script (not a hand-copied snippet) on just
+# 3 paddocks before committing to the full pilot job. Per 2026-08-31 process feedback: always do
+# this first. Short walltime on purpose -- if this doesn't finish in 20 min, something is wrong
+# and the full job would be too.
+#   qsub pbs_scripts/download_sentinel2_shadow_pilot_smoketest.pbs
+#PBS -N s2_shadow_smoketest
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:20:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/download_sentinel2_shadow_pilot.py --limit 3

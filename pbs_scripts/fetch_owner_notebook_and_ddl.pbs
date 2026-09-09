@@ -1,0 +1,22 @@
+#!/bin/bash
+# Snowflake session -> copyq (normal queue has no internet route). Duo push fires the instant
+# connect() runs; stdout redirected to a live-tailable file on /g/data since PBS's own -o
+# staging only copies back at job completion.
+#   qsub pbs_scripts/fetch_owner_notebook_and_ddl.pbs
+#PBS -N notebook_ddl_pull
+#PBS -l mem=4GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/fetch_owner_notebook_and_ddl.py \
+  > output/data-scoping/fetch_owner_notebook_and_ddl_live.log 2>&1

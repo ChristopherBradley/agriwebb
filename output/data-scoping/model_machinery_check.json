@@ -1,0 +1,44 @@
+{
+  "formula": "deaths_head_arm1 ~ C(shade_class, Treatment(reference='none')) + C(farm) + C(year) + sin1 + cos1 + sin2 + cos2 + log_area + log_stocking",
+  "outcome": "deaths_head_arm1",
+  "draws": 200,
+  "n_paddock_months": 68060,
+  "n_paddocks": 1810,
+  "n_farms": 30,
+  "n_deaths": 36040.0,
+  "deaths_by_shade_class": {
+    "ample": 21572.0,
+    "limited": 4955.0,
+    "none": 9513.0
+  },
+  "converged": true,
+  "seconds_per_fit": 9.9,
+  "nb_alpha": 78.993,
+  "n_params": 44,
+  "null_draws_completed": 200,
+  "null_rejection_rate_at_0.05": 0.05,
+  "null_rr_quantiles": {
+    "0.025": 0.737,
+    "0.25": 0.921,
+    "0.5": 1.01,
+    "0.75": 1.096,
+    "0.975": 1.265
+  },
+  "power": {
+    "0.7": {
+      "draws": 100,
+      "power": 0.82,
+      "median_estimated_RR": 0.699
+    },
+    "0.8": {
+      "draws": 100,
+      "power": 0.38,
+      "median_estimated_RR": 0.817
+    },
+    "0.9": {
+      "draws": 100,
+      "power": 0.14,
+      "median_estimated_RR": 0.891
+    }
+  }
+}

@@ -1,0 +1,3870 @@
+{
+  "schema": "FORAGECASTER_PROD.SUSTAINABILITY",
+  "date": "2026-09-07",
+  "objects": {
+    "ACLAND_HISTORICAL_WEATHER_DJF": {
+      "kind": "view",
+      "created_on": "2026-03-10 13:18:45.440000+11:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "PERCENTILE",
+          "type": "NUMBER(2,0)"
+        },
+        {
+          "name": "SEASON_LABEL",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TARGET_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ACTUAL_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "DAILY_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MAX_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMAX",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_PAN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RADIATION",
+          "type": "FLOAT"
+        },
+        {
+          "name": "VP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "VP_DEFICIT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_SYN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_MORTON_LAKE",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_SHORT_CROP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_TALL_CROP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_ACTUAL",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_POTENTIAL",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_WET",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MSLP",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 451,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/acland_historical_weather_djf_2026-09-07.csv",
+      "seconds": 23.6
+    },
+    "ACLAND_HISTORICAL_WEATHER_MAM": {
+      "kind": "view",
+      "created_on": "2026-03-10 13:18:46.041000+11:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "PERCENTILE",
+          "type": "NUMBER(2,0)"
+        },
+        {
+          "name": "SEASON_LABEL",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TARGET_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ACTUAL_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "DAILY_RAIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MAX_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMAX",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_PAN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RADIATION",
+          "type": "FLOAT"
+        },
+        {
+          "name": "VP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "VP_DEFICIT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_SYN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "EVAP_MORTON_LAKE",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_SHORT_CROP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_TALL_CROP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_ACTUAL",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_POTENTIAL",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ET_MORTON_WET",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MSLP",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 460,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/acland_historical_weather_mam_2026-09-07.csv",
+      "seconds": 5.9
+    },
+    "AW_ACTIVE_FARMS_BREED_PRESENCE": {
+      "kind": "view",
+      "created_on": "2026-05-06 15:39:01.999000+10:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        }
+      ],
+      "rows": 894876,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/aw_active_farms_breed_presence_2026-09-07.csv",
+      "seconds": 274.2
+    },
+    "AW_ACTIVE_FARMS_MAJOR_AGG_PRESENCE": {
+      "kind": "view",
+      "created_on": "2026-05-06 15:48:07.255000+10:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "MAJOR_AGG",
+          "type": "VARCHAR(16777216)"
+        }
+      ],
+      "rows": 415555,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/aw_active_farms_major_agg_presence_2026-09-07.csv",
+      "seconds": 263.0
+    },
+    "AW_ACTIVE_FARMS_THI": {
+      "kind": "view",
+      "created_on": "2026-05-06 13:18:21.176000+10:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "MAX_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMAX",
+          "type": "FLOAT"
+        },
+        {
+          "name": "RH_TMIN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MAX_TEMP_THI",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP_THI",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 16405096,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/aw_active_farms_thi_2026-09-07.csv",
+      "seconds": 161.8
+    },
+    "AW_ACTIVE_FARMS_THI_SEVERITY": {
+      "kind": "view",
+      "created_on": "2026-05-06 16:22:12.013000+10:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "MAJOR_AGG",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAX_TEMP_THI",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP_THI",
+          "type": "FLOAT"
+        },
+        {
+          "name": "SEVERITY_LEVEL",
+          "type": "NUMBER(1,0)"
+        },
+        {
+          "name": "SEVERITY_LABEL",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "RECOVERY_FAILED",
+          "type": "BOOLEAN"
+        }
+      ],
+      "rows": 415555,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/aw_active_farms_thi_severity_2026-09-07.csv",
+      "seconds": 276.7
+    },
+    "BREED_CATEGORY_LOOKUP": {
+      "kind": "view",
+      "created_on": "2026-05-06 15:47:16.250000+10:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_AGG",
+          "type": "VARCHAR(16777216)"
+        }
+      ],
+      "rows": 763,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/breed_category_lookup_2026-09-07.csv",
+      "seconds": 0.5
+    },
+    "BREED_HIERARCHY_LOOKUP": {
+      "kind": "view",
+      "created_on": "2026-03-16 18:03:35.513000+11:00",
+      "rows_meta": null,
+      "comment": "",
+      "columns": [
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CANON_BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        }
+      ],
+      "rows": 763,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/breed_hierarchy_lookup_2026-09-07.csv",
+      "seconds": 0.3
+    },
+    "IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS": {
+      "kind": "view",
+      "created_on": "2026-06-03 13:48:11.204000+10:00",
+      "rows_meta": null,
+      "comment": "Per-paddock list defining the IAM operation envelope for the IAM mortality study (2023-2025). A paddock is in scope if any IAM cattle grazed it (head_count > 0) at any point in the study window. Paddocks grazed only by MOB livestock, only by sheep, or only by unrecorded-species livestock are out of scope: they do not represent area the IAM cattle operation has used.  Area: this view exposes landsize_ha (the full paddock area). The arable subset (arablelandsize_ha) is not used because total area is what animals physically occupy, and arable area can substantially under- represent grazable land where pasture covers timbered or unimproved country. Switching to landsize_ha is consistent throughout this study.  Zero-area paddocks: paddocks where landsize_ha is null or 0 are retained in this view (they are part of the IAM cattle operation history) but flagged via the area being null/zero. Downstream views must restrict to landsize_ha > 0 wherever density (head/area) or MJ-density is computed, since these quantities are undefined without area. Exposure counts that do not involve area (e.g. cohort animal-days) can include zero-area paddocks.  pasture_state_group classifies the paddock into one of five groups for downstream density/exposure decomposition: - yard (raw pasture_state = \"Yard\") - pen (raw pasture_state = \"Pen\")- feedlot (raw pasture_state = \"Feedlot\") - laneway (raw pasture_state = \"Laneway\") - grazing   (everything else: Grazing, Cropping, Vegetation, Hay, RestorationZone, Wetland, etc., plus null pasture_state) Confinement states (yard, pen, feedlot, laneway) and grazing are treated separately downstream because they represent qualitatively different management situations even when their nominal head/ha values are similar. Unknown/future pasture_state values are folded into the grazing group by default; this is the safer direction (a new state is treated as grazing unless explicitly reclassified later).  Note on PLH MJ field semantics (for downstream views aggregating energy demand): load_mj_per_day in PADDOCK_LOAD_HISTORIES is recorded per animal, not per mob. For correct total daily MJ demand of a stay, multiply by head_count. This is a no-op for IAM rows (head_count = 1) but materially changes MOB aggregations.  Scope: farms listed in IAM_MORTALITY_STUDY_QUALIFYING_FARMS_dev. Source views: PADDOCK_LOAD_HISTORIES, CHARACTERISTICS_IAM, GLOBAL_PADDOCKS.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "LANDSIZE_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "PASTURE_STATE_RAW",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "PASTURE_STATE_GROUP",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "rows": 10706,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cattle_grazable_paddocks_2026-09-07.csv",
+      "seconds": 25.0
+    },
+    "IAM_MORTALITY_STUDY_COHORT_BIOMASS_MONTHLY": {
+      "kind": "view",
+      "created_on": "2026-06-01 10:23:00.019000+10:00",
+      "rows_meta": null,
+      "comment": "Cohort-experienced biomass for the IAM mortality study (2023-2025),\nat monthly resolution per cohort per farm. Cohort grain is\n(farm, calendar_month, age_class, sex, major_category) \u2014 matching\nIAM_MORTALITY_STUDY_COHORT_DENSITY_MONTHLY.\n\nThe cohort-experienced biomass is an animal-day-weighted average of\npaddock-month biomass values, taken over every (cohort animal, day,\npaddock) cell where the cohort had presence in the month. Animals in\nthe same cohort but in different paddocks contribute independently; the\ncohort-experienced biomass is the weighted mean of the paddock-month\nbiomass values they each experienced.\n\nPaddock-month biomass comes from IAM_MORTALITY_STUDY_PADDOCK_BIOMASS_MONTHLY.\nThree imputation strategies are exposed (strict, nearest, linterp) per\nbiomass measure (green, dry, total). Each cell weights the paddock-month\nbiomass at the appropriate strategy by the cohort animal-days in that\npaddock-day. Where the paddock-month biomass is null (no source\nobservation reachable under that strategy), the (cohort, paddock, day)\ncell does not contribute to the biomass numerator or its corresponding\ncoverage denominator \u2014 but it does still contribute to the per-group\nexposure denominator (cohort_*_animal_days).\n\nDecomposition by pasture_state_group (grazing, yard, pen, feedlot,\nlaneway): each biomass measure is computed separately within each\ngroup, weighted by cohort animal-days in that group. Biomass values for\nconfinement groups (yard/pen/feedlot/laneway) are not biologically\nmeaningful for forage analysis but are computed for completeness so\ndownstream consumers can decide whether to use them.\n\nCoverage columns per strategy \u00d7 group:\ncohort_*_animal_days_with_biomass_* gives the cohort animal-days that\nhad a non-null paddock-month biomass under that strategy in that group.\nCombined with cohort_*_animal_days (the unconditional exposure count),\nthese let R compute coverage_fraction = animal_days_with_biomass /\nanimal_days for any combination of strategy and group. Cohort-months\nwith low coverage in the grazing group can be filtered or downweighted\nin downstream modelling.\n\nAnimals with age_class, sex, or major_category = \"Unrecorded\" are\nretained but will not match a modelled cohort in the GLMM.\n\nSource views/tables: IAM_MORTALITY_STUDY_COHORT_PADDOCK_SEGMENTS_dev,\nIAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS,\nIAM_MORTALITY_STUDY_PADDOCK_BIOMASS_MONTHLY_dev.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "COHORT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        }
+      ],
+      "rows": 90210,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_biomass_monthly_2026-09-07.csv",
+      "seconds": 61.5
+    },
+    "IAM_MORTALITY_STUDY_COHORT_DENSITY_MONTHLY": {
+      "kind": "view",
+      "created_on": "2026-05-28 16:02:39.993000+10:00",
+      "rows_meta": null,
+      "comment": "Cohort-experienced physical density, MJ energy load, and confinement-exposure animal-days for the IAM mortality study (2023-2025), at monthly resolution per cohort per farm. Cohort grain is (farm, calendar_month, age_class, sex, major_category) \u2014 major_category sourced from CHARACTERISTICS_IAM.MAJOR_CATEGORY. This is a deliberate departure from MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY (which is at breed level); reconciliation between the two should be at the per-(farm, month) level only.  The cohort-experienced quantities are animal-day-weighted averages of paddock-day quantities, taken over every (cohort animal, day, paddock) cell where the cohort had presence in the month. Animals in the same cohort but in different paddocks contribute independently; the cohort- experienced quantity is the weighted mean of the paddock-day densities they each experienced.  Self-inclusion: a cohort's own animals count toward the density and MJ load it experiences. A paddock-day with 100 cohort A animals and no other livestock produces density = 100 /paddock_landsize_ha for cohort A.  Decomposition by pasture_state_group (5 groups: grazing, yard, pen, feedlot, laneway). Each density / mj_load measure is computed separately within each group, weighted by cohort animal-days *in that group*. Cohort animal-days outside the group do not contribute to that group's average \u2014 i.e. cohort_density_grazing_* is the cohort-experienced density during the cohort's time in grazing paddocks, not the cohort's overall density averaged including yard time.  Species variants for each density /mj_load measure:   cattle_iam:  IAM cattle only contribute to the paddock-day numerator   cattle: IAM + MOB cattle contribute   all: IAM + MOB cattle + IAM + MOB sheep contribute All variants use the same animal-day weighting (cohort IAM cattle presence). Sheep and MOB animals enter only via the paddock-day quantity, never as weighting.  Confinement-exposure columns: cohort_*_animal_days reports cohort animal-days spent in each pasture_state_group. These are exposure counts (no area required) and include cohort time in zero-area paddocks within the group. The density and mj_load columns for the same group exclude zero-area paddocks (the quantities are undefined there) but the exposure column does not.  Area handling: density and mj_load are normalised by landsize_ha. Where landsize_ha is null or 0, the paddock-day density/mj_load is null and the (cohort_animals \u00d7 density) numerator contribution is null, which SUM ignores; the denominator (cohort_animal_days) for that group counts only the cohort animal-days in paddocks where landsize_ha > 0 (so density and exposure use slightly different denominators within the same group when zero-area paddocks are present). This keeps both quantities physically meaningful: density is averaged over the area- defined subset, exposure is the true total. See cohort_*_animal_days vs cohort_*_animal_days_with_area for the split.  Animals with age_class, sex, or major_category = \"Unrecorded\" are retained here but will not match a modelled cohort in the GLMM.  Source views/tables: IAM_MORTALITY_STUDY_COHORT_PADDOCK_SEGMENTS_dev, IAM_MORTALITY_STUDY_PADDOCK_DENSITY_DAILY_dev.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "COHORT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_LANEWAY",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 90216,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_density_monthly_2026-09-07.csv",
+      "seconds": 35.6
+    },
+    "IAM_MORTALITY_STUDY_COHORT_PADDOCK_SEGMENTS": {
+      "kind": "view",
+      "created_on": "2026-06-03 14:26:43.798000+10:00",
+      "rows_meta": null,
+      "comment": "IAM cattle paddock stay segments tagged with cohort identity for\nthe IAM mortality study (2023-2025). Each row represents a contiguous\nsegment of one animal in one paddock during which the animal belonged\nto a single cohort (age class, sex, major_category combination).\n\nCohort grain: (age_class, sex, major_category). Major_category is a\ncoarser breed grouping sourced from CHARACTERISTICS_IAM.MAJOR_CATEGORY,\nwhich matches the breed_lookup.csv aggregation used in downstream R\nmodelling. This is a deliberate departure from\nMONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY, which is at breed grain \u2014\nreconciliation between the two should be at the per-(farm, month) level\nonly, since cohort definitions differ.\n\nGranularity: per (livestock_id, paddock_id, age-class segment). A single\nPLH stay produces multiple rows if it crosses an age-class boundary\n(e.g. an animal that turns 12 months partway through a paddock stay\ncontributes a \"6-12 months\" row and a \"12-24 months\" row).\n\nCohort identity rules:\n  - age_class: based on age at exposure with boundaries at 6, 12, and\n    24 months from birth. Animals with null birth_date are retained\n    with age_class = \"Unrecorded\".\n  - sex: from CHARACTERISTICS_IAM (most recent record by\n    last_modified_date). Null coalesced to \"Unrecorded\".\n  - major_category: from CHARACTERISTICS_IAM (most recent record).\n    Null coalesced to \"Unrecorded\".\n\nbirth_date is cast to DATE before use; the source column is stored as\nTIMESTAMP and propagating a sub-day time component through age-boundary\ncalculations would produce segment_start values with non-midnight times,\nwhich silently misalign with date-grain joins downstream (e.g.\nday-spine joins use \">= observation_date\" semantics, and a segment\nstarting at 2023-07-31 14:00:00 would skip the 2023-07-31 day-spine\nrow). Casting to DATE eliminates this class of bug.\n\nAnimals with age_class, sex, or major_category = \"Unrecorded\" are\nretained for completeness and correct paddock-day occupancy in\ndownstream aggregations, but will not match a modelled cohort in the\nGLMM (which expects fully-specified cohort categories).\n\nScope: IAM cattle only. MOB cattle and sheep are not included here,\nsince cohort membership requires individual-level information. Paddock\nscope: IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS (all paddocks where\nIAM cattle were ever present during the study, regardless of area or\npasture_state_group \u2014 see source view for definition).\n\nPLH cleaning mirrors MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY:\ndeduplicate, cast to DATE, coalesce END_DATE with START_DATE +\nDAY_COUNT, trim overlapping intervals to the next start_date for the\nsame livestock_id (END_DATE ASC tiebreaker), drop zero-duration\nrecords. Segments clipped to the 2023-2025 study window.\n\nSource views: PADDOCK_LOAD_HISTORIES, CHARACTERISTICS_IAM,\nIAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "LIVESTOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEGMENT_START",
+          "type": "DATE"
+        },
+        {
+          "name": "SEGMENT_END",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        }
+      ],
+      "rows": 8456625,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_paddock_segments_2026-09-07.csv",
+      "seconds": 143.1
+    },
+    "IAM_MORTALITY_STUDY_FARM_DENSITY_MONTHLY": {
+      "kind": "view",
+      "created_on": "2026-06-03 13:57:26.480000+10:00",
+      "rows_meta": null,
+      "comment": "Farm-month physical density of grazing livestock for the IAM mortality study (2023-2025). Density is total animal head count averaged over the month, divided by the farm grazable area. Intended for use as the farm_density_month predictor in the IAM cattle mortality GLMM.  Scope: only grazing-state paddocks contribute to either the numerator or the denominator. Confinement-state paddocks (yard, pen, feedlot, laneway) are excluded from this farm-level density measure because they represent qualitatively different management states. Confinement exposure is captured separately in the cohort-level view.  Numerator: animal-days summed across cattle (IAM and MOB) and sheep (IAM and MOB) in grazing-state paddocks where IAM cattle were also present that month (Interpretation 2: same paddock, same month). Sheep and MOB cattle in paddocks not occupied by IAM cattle that month are excluded; they do not contribute to crowding the IAM cattle experience. Within each qualifying paddock-month, all animal-days of in-scope species are counted regardless of strict day-level overlap with IAM cattle. The animal-days total is divided by days in the month to give the time-averaged head count. Sheep are counted as 1 head per animal, matching the crowding/transmission/exposure mechanism the predictor targets.  Denominator: sum of landsize_ha across grazing-state paddocks in the envelope (IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS) with landsize_ha > 0. Constant per farm. Paddocks with landsize_ha null or 0 are excluded from the denominator (density is undefined without area); animal-days in such paddocks are also excluded from the numerator for consistency.  PLH cleaning mirrors MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY: deduplicate (SELECT DISTINCT), cast to DATE, coalesce END_DATE with START_DATE + DAY_COUNT, trim overlapping intervals to the next start_date for the same livestock_id (END_DATE ASC tiebreaker), drop zero-duration records. Unrecorded-species livestock are excluded.  Note on PLH MJ field semantics (not used here; relevant to downstream views): load_mj_per_day is per animal, not per mob.  Scope: farms listed in IAM_MORTALITY_STUDY_QUALIFYING_FARMS_dev. Source views: PADDOCK_LOAD_HISTORIES, CHARACTERISTICS_IAM, CHARACTERISTICS_MOB, IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "IAM_CATTLE_ANIMAL_DAYS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "CATTLE_ANIMAL_DAYS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "SHEEP_ANIMAL_DAYS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "AVG_TOTAL_HEAD_COUNT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "GRAZABLE_AREA_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "FARM_DENSITY_PER_HA",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 8440,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_farm_density_monthly_2026-09-07.csv",
+      "seconds": 66.9
+    },
+    "IAM_MORTALITY_STUDY_FARM_MONTH_DENSITY": {
+      "kind": "view",
+      "created_on": "2026-06-12 16:25:44.255000+10:00",
+      "rows_meta": null,
+      "comment": "Farm-month energy-load density for the IAM mortality study (2023-2025),\nrolled up from IAM_MORTALITY_STUDY_PADDOCK_DENSITY_DAILY.\n\nGrain: one row per (farm, calendar_month), restricted to farm-months in\nwhich the farm held IAM cattle on at least one paddock-day. The presence\ntest is head-based (MAX(has_iam_cattle)), NOT MJ-based, so months whose\nonly IAM cattle were milk-fed calves (load_mj_per_day = 0, head_count > 0)\nare retained.\n\nTwo independent design axes are materialised so the choice can be made\ndownstream:\n\n  FILTER GRAIN (which paddock-time counts as co-grazing context)\n    _daily   - concurrent filter: context counted only on paddock-days\n               that themselves held IAM cattle. Most faithful to \"grazing\n               intensity the IAM cattle were actually exposed to\".\n    _monthly - paddock-month filter: context counted on every day of any\n               paddock-month that held IAM cattle on at least one day.\n               Reproduces the older paddock-month filter used in\n               MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY.\n    Within a scope, _monthly >= _daily always (the monthly day-set is a\n    superset). They coincide for paddocks whose IAM-cattle occupancy does\n    not rotate within a month.\n\n  SCOPE (which paddocks count, numerator and denominator)\n    _grazing  - grazing paddocks only (pasture_state_group = grazing).\n    _envelope - all envelope paddocks, incl. yard/pen/feedlot/laneway.\n\niam_cattle_mj has no grain suffix: IAM-cattle MJ is nonzero only on\nIAM-cattle days, so it is identical under both filters. It is split by\nscope only. Nesting: iam_cattle_mj <= cattle_mj <= total_mj.\n\nNumerator/denominator asymmetry (intentional): the numerator is the MJ\nload on IAM-cattle-involved paddock-time, while the denominator is the\nwhole-scope farm area. mj_density_* is therefore \"co-grazed energy load\nspread over the farm's grazing (or envelope) area\", a whole-farm\nintensity proxy scoped to where IAM cattle were involved - not a\nwithin-paddock density.\n\nUnits: mj_density_* is MJ ME per hectare per day, time-averaged over the\ncalendar month (divisor = full days in month, including IAM-cattle-absent\ndays, matching the head-count series convention).\n\nArea handling mirrors the daily view: densities are normalised by the\nsummed landsize_ha of positive-area paddocks in scope; farms with no\npositive-area paddock in scope return NULL density (building-block MJ\ncolumns are still populated).",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "DAYS_IN_MONTH",
+          "type": "NUMBER(2,0)"
+        },
+        {
+          "name": "GRAZING_AREA_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "ENVELOPE_AREA_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "IAM_CATTLE_MJ_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_CATTLE_MJ_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "CATTLE_MJ_DAILY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "SHEEP_MJ_DAILY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_DAILY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "CATTLE_MJ_DAILY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "SHEEP_MJ_DAILY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_DAILY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "CATTLE_MJ_MONTHLY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "SHEEP_MJ_MONTHLY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_MONTHLY_GRAZING",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "CATTLE_MJ_MONTHLY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "SHEEP_MJ_MONTHLY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_MONTHLY_ENVELOPE",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MJ_DENSITY_DAILY_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MJ_DENSITY_DAILY_ENVELOPE",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MJ_DENSITY_MONTHLY_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MJ_DENSITY_MONTHLY_ENVELOPE",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 8457,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_farm_month_density_2026-09-07.csv",
+      "seconds": 120.9
+    },
+    "IAM_MORTALITY_STUDY_PADDOCK_BIOMASS_MONTHLY": {
+      "kind": "view",
+      "created_on": "2026-08-17 14:11:40.106000+10:00",
+      "rows_meta": null,
+      "comment": "Paddock-month satellite biomass (TSDM) for the IAM mortality study (2023-2025) with three imputation strategies.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "LANDSIZE_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "PASTURE_STATE_GROUP",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GREEN_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "DRY_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROVENANCE_STRICT",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_STRICT_DAYS",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "GREEN_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "DRY_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROVENANCE_NEAREST",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_NEAREST_DAYS",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "GREEN_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DRY_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "TOTAL_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP_DAYS_BEFORE",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP_DAYS_AFTER",
+          "type": "NUMBER(9,0)"
+        }
+      ],
+      "rows": 385416,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_paddock_biomass_monthly_2026-09-07.csv",
+      "seconds": 56.4
+    },
+    "IAM_MORTALITY_STUDY_PADDOCK_DENSITY_DAILY": {
+      "kind": "view",
+      "created_on": "2026-06-03 14:08:18.620000+10:00",
+      "rows_meta": null,
+      "comment": "Paddock-day physical density and energy load for the IAM mortality\nstudy (2023-2025), at daily resolution across all paddocks in the IAM\noperation envelope (IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS).\n\nGranularity: one row per (farm, paddock, day) for every day in 2023-01-01\nto 2025-12-31. Days on which a paddock had no animals present produce a\nrow with zero head count and zero MJ load.\n\nArea handling: density and mj_load_density are normalised by landsize_ha\n(the full paddock area, not the arable subset). For paddocks where\nlandsize_ha is null or zero, both densities are returned as null;\nbuilding-block columns (head counts and MJ load by species/type) are\npopulated regardless of area, since these quantities do not depend on\narea. Downstream views can use the building blocks for exposure counts\n(no area required) and the density columns only for density predictors\n(area required).\n\npasture_state_group is carried through from\nIAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS for convenience. Values:\ngrazing, yard, pen, feedlot, laneway.\n\nBuilding-block columns: head count and MJ load are reported separately\nby species (cattle / sheep) and tracking type (IAM / MOB). Aggregations\n(total_head_count, total_mj_load) and densities normalised by landsize\nare also exposed for convenience. Downstream views can recompute the\naggregations differently (e.g. species-weighted, DSE-converted) by\nreferring to the building-block columns.\n\nMJ accounting: load_mj_per_day in PADDOCK_LOAD_HISTORIES is per animal,\nnot per mob. MJ contributions here are computed as\nload_mj_per_day * head_count * (days overlapping the paddock-day), which\nis a no-op for IAM rows (head_count = 1) and correctly scales MOB rows.\n\nPLH cleaning mirrors MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY:\ndeduplicate (SELECT DISTINCT), cast to DATE, coalesce END_DATE with\nSTART_DATE + DAY_COUNT, trim overlapping intervals to the next start_date\nfor the same livestock_id (END_DATE ASC tiebreaker), drop zero-duration\nrecords. Unrecorded-species livestock are excluded.\n\nScope: paddocks in IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS.\nSource views: PADDOCK_LOAD_HISTORIES, CHARACTERISTICS_IAM,\nCHARACTERISTICS_MOB, IAM_MORTALITY_STUDY_CATTLE_GRAZABLE_PADDOCKS.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "OBSERVATION_DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "LANDSIZE_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "PASTURE_STATE_GROUP",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "IAM_CATTLE_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_CATTLE_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_SHEEP_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_SHEEP_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_CATTLE_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_CATTLE_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_SHEEP_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_SHEEP_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_HEAD_COUNT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_LOAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "HAS_IAM_CATTLE",
+          "type": "NUMBER(1,0)"
+        },
+        {
+          "name": "DENSITY_PER_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MJ_LOAD_PER_HA",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 11733776,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_paddock_density_daily_2026-09-07.csv",
+      "seconds": 387.5
+    },
+    "IAM_MORTALITY_STUDY_QUALIFYING_FARMS": {
+      "kind": "view",
+      "created_on": "2026-03-26 12:40:41.415000+11:00",
+      "rows_meta": null,
+      "comment": "Farms qualifying for the broadscale mortality study. Inclusion criteria: (1) farm exists in GLOBAL_FARMS with a valid REGION_ID and COUNTRY = AU, (2) farm has IAM death records in each of 2023, 2024, and 2025, (3) farm has IAM paddock load history with stays starting in each of 2023, 2024, and 2025. This view is the single source of truth for study population filtering.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        }
+      ],
+      "rows": 259,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_qualifying_farms_2026-09-07.csv",
+      "seconds": 91.9
+    },
+    "MOB_MORTALITY_STUDY_QUALIFYING_FARMS": {
+      "kind": "view",
+      "created_on": "2026-03-30 12:04:54.896000+11:00",
+      "rows_meta": null,
+      "comment": "Farms qualifying for the broadscale mortality study (mob). Inclusion criteria: (1) farm exists in GLOBAL_FARMS with a valid REGION_ID and COUNTRY = AU, (2) farm has mob death records in each of 2023, 2024, and 2025, (3) farm has mob paddock load history with stays starting in each of 2023, 2024, and 2025. This view is the single source of truth for mob study population filtering.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        }
+      ],
+      "rows": 1440,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/mob_mortality_study_qualifying_farms_2026-09-07.csv",
+      "seconds": 71.6
+    },
+    "MONTHLY_ANIMALS_PER_PADDOCK_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:29:42.028000+11:00",
+      "rows_meta": null,
+      "comment": "Monthly animal populations per paddock by cohort for all farms in REGION_ID = 3030. Each record represents a single farm/paddock/month/cohort combination with population metrics including animal-days, average head count, and unique head count.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 56854,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_animals_per_paddock_region_3030_2026-09-07.csv",
+      "seconds": 88.5
+    },
+    "MONTHLY_DEATHS_PER_PADDOCK_ACLAND_DEADPIT_REASSIGN": {
+      "kind": "view",
+      "created_on": "2026-03-12 12:08:41.999000+11:00",
+      "rows_meta": null,
+      "comment": "Monthly livestock death counts attributed to paddock at time of death, by farm, paddock, calendar month, and cohort (age class, species, sex, breed). Paddock is determined by matching death timestamp to paddock stay intervals, with unmatched cases assigned UNKNOWN_PADDOCK_AT_DEATH. Deaths in the dead pit paddock for fewer than REASSIGNMENT_THRESHOLD_DAYS are reassigned to the animal's previous paddock when one exists, on the basis that the animal likely died (or became mortally ill) in that paddock before being moved. This view serves as the numerator for paddock-level mortality rate calculations.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(8388608)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 169,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_deaths_per_paddock_acland_deadpit_reassign_2026-09-07.csv",
+      "seconds": 58.9
+    },
+    "MONTHLY_DEATHS_PER_PADDOCK_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:31:09.475000+11:00",
+      "rows_meta": null,
+      "comment": "Monthly livestock death counts attributed to paddock at time of death, by farm, paddock, calendar month, and cohort (age class, species, sex, breed) for all farms in REGION_ID = 3030. Paddock is determined by matching death timestamp to paddock stay intervals, with unmatched cases assigned UNKNOWN_PADDOCK_AT_DEATH. This view serves as the numerator for paddock-level mortality rate calculations.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(8388608)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 863,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_deaths_per_paddock_region_3030_2026-09-07.csv",
+      "seconds": 120.1
+    },
+    "MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY": {
+      "kind": "view",
+      "created_on": "2026-06-23 10:48:21.881000+10:00",
+      "rows_meta": null,
+      "comment": "Farm-level monthly livestock mortality rates by cohort for all farms qualifying for the broadscale mortality study. Qualifying criteria defined in STUDY_QUALIFYING_FARMS. Analysis window: 2023-01-01 to 2025-12-31. Denominator computed directly from paddock stay records to ensure correct unique head counts at farm level. Numerator counts only deaths matching a cohort-month with recorded exposure; deaths lacking matching paddock exposure are excluded (no denominator available). MAJOR_CATEGORY is sourced from CHARACTERISTICS_IAM.MAJOR_CATEGORY (latest record per animal), matching the cohort views, and is carried alongside BREED so breed-level rates remain recoverable by summing over major_category within a breed.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        },
+        {
+          "name": "OVERALL_REGION",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "COUNTRY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "GEO_STATE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "POST_CODE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 161440,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_death_rates_mortality_study_2026-09-07.csv",
+      "seconds": 177.6
+    },
+    "MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY_MOB": {
+      "kind": "view",
+      "created_on": "2026-04-01 15:40:28.243000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level monthly livestock mortality rates by cohort for mob-type livestock.\nQualifying criteria defined in MOB_MORTALITY_STUDY_QUALIFYING_FARMS.\nAnalysis window: 2023-01-01 to 2025-12-31.\n\nData cleaning applied:\n1. Both DEATH_RECORD_MOB and PADDOCK_LOAD_HISTORIES are deduplicated (SELECT DISTINCT).\n2. PLH overlaps are resolved by trimming each record END_DATE to the next START_DATE for the same mob.\n3. Death observation dates are truncated to DATE to remove sub-day precision.\n4. PLH dates are cast to DATE to remove timezone inconsistencies.\n5. Deaths on PLH boundaries are assigned to the earlier PLH window (QUALIFY ROW_NUMBER ORDER BY plh.START_DATE).\n6. Orphan deaths (within 7 days after most recent PLH end) are included in the numerator only.\n7. Cumulative deaths exceeding PLH head count are capped at the PLH head count (head count floors at 0).\n8. PLH windows are split at death event dates, stepping head count down to reflect reduced exposure.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        },
+        {
+          "name": "OVERALL_REGION",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "COUNTRY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "GEO_STATE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "POST_CODE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(38,6)"
+        }
+      ],
+      "rows": 716401,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_death_rates_mortality_study_mob_2026-09-07.csv",
+      "seconds": 250.9
+    },
+    "MONTHLY_FARM_DEATH_RATES_MORTALITY_STUDY_TEST_DEDUP": {
+      "kind": "view",
+      "created_on": "2026-04-01 17:06:19.031000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level monthly livestock mortality rates by cohort for all farms qualifying for the broadscale mortality study. Qualifying criteria defined in IAM_MORTALITY_STUDY_QUALIFYING_FARMS. Analysis window: 2023-01-01 to 2025-12-31.\n\nData cleaning applied:\n1. PADDOCK_LOAD_HISTORIES deduplicated (SELECT DISTINCT) and cast to DATE.\n2. PLH overlaps resolved by trimming each record END_DATE to the next START_DATE for the same animal, with END_DATE ASC tiebreaker for same-start-date records.\n3. Zero-duration records dropped after trimming.\nDenominator computed directly from cleaned paddock stay records. Numerator includes all deaths regardless of paddock attribution.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        },
+        {
+          "name": "OVERALL_REGION",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "COUNTRY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "GEO_STATE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "POST_CODE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 161438,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_death_rates_mortality_study_test_dedup_2026-09-07.csv",
+      "seconds": 198.2
+    },
+    "MONTHLY_FARM_DEATH_RATES_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:30:23.795000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level monthly livestock mortality rates by cohort (age class, species, sex, breed) for all farms in REGION_ID = 3030. Denominator is computed directly from paddock stay records to ensure correct unique head counts at farm level (avoiding double-counting animals that moved between paddocks within a month). Numerator includes all deaths, including those not matched to a paddock.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(36,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(36,6)"
+        }
+      ],
+      "rows": 17744,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_death_rates_region_3030_2026-09-07.csv",
+      "seconds": 203.9
+    },
+    "MONTHLY_FARM_EXPOSURE": {
+      "kind": "view",
+      "created_on": "2026-03-26 12:31:47.697000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level monthly livestock exposure by cohort for all farms. Analysis window: 2015-01-01 to 2025-12-31. Computed from paddock stay records.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        },
+        {
+          "name": "OVERALL_REGION",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "COUNTRY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "GEO_STATE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "POST_CODE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 1172267,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_exposure_2026-09-07.csv",
+      "seconds": 102.5
+    },
+    "MONTHLY_PADDOCK_DEATH_RATES_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-10 16:26:45.413000+11:00",
+      "rows_meta": null,
+      "comment": "Monthly paddock-level livestock mortality rates by cohort for all farms in REGION_ID = 3030, combining death counts (numerator) with animal exposure (denominator). Includes fundamental epidemiological rate (deaths per animal-day), population-based monthly mortality (deaths per average headcount), and crude cohort mortality (unique deaths per unique animals exposed), with standard scaling factors for reporting.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 56854,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_paddock_death_rates_region_3030_2026-09-07.csv",
+      "seconds": 212.0
+    },
+    "YEARLY_ANIMALS_PER_PADDOCK_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:30:07.478000+11:00",
+      "rows_meta": null,
+      "comment": "Yearly animal populations per paddock by cohort for all farms in REGION_ID = 3030. Each record represents a single farm/paddock/year/cohort combination with population metrics including animal-days, average head count, and unique head count.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 19584,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_animals_per_paddock_region_3030_2026-09-07.csv",
+      "seconds": 71.8
+    },
+    "YEARLY_DEATHS_PER_PADDOCK_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:31:22.824000+11:00",
+      "rows_meta": null,
+      "comment": "Yearly livestock death counts attributed to paddock at time of death, by farm, paddock, calendar year, and cohort (age class, species, sex, breed) for all farms in REGION_ID = 3030. Paddock is determined by matching death timestamp to paddock stay intervals, with unmatched cases assigned UNKNOWN_PADDOCK_AT_DEATH. This view serves as the numerator for paddock-level yearly mortality rate calculations.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(8388608)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 711,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_deaths_per_paddock_region_3030_2026-09-07.csv",
+      "seconds": 125.0
+    },
+    "YEARLY_FARM_DEATH_RATES_MORTALITY_STUDY": {
+      "kind": "view",
+      "created_on": "2026-03-13 21:02:07.756000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level yearly livestock mortality rates by cohort for all farms qualifying for the broadscale mortality study. Qualifying criteria defined in STUDY_QUALIFYING_FARMS. Analysis window: 2023-01-01 to 2025-12-31. Denominator computed directly from paddock stay records to ensure correct unique head counts at farm level. Numerator includes all deaths regardless of paddock attribution.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_YEAR",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_YEAR",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 20551,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_farm_death_rates_mortality_study_2026-09-07.csv",
+      "seconds": 158.2
+    },
+    "YEARLY_FARM_DEATH_RATES_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 17:30:44.635000+11:00",
+      "rows_meta": null,
+      "comment": "Farm-level yearly livestock mortality rates by cohort (age class, species, sex, breed) for all farms in REGION_ID = 3030. Denominator is computed directly from paddock stay records to ensure correct unique head counts at farm level (avoiding double-counting animals that moved between paddocks within a year). Numerator includes all deaths, including those not matched to a paddock.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(36,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_YEAR",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_YEAR",
+          "type": "NUMBER(36,6)"
+        }
+      ],
+      "rows": 2908,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_farm_death_rates_region_3030_2026-09-07.csv",
+      "seconds": 197.0
+    },
+    "YEARLY_PADDOCK_DEATH_RATES_REGION_3030": {
+      "kind": "view",
+      "created_on": "2026-03-12 09:42:57.736000+11:00",
+      "rows_meta": null,
+      "comment": "Yearly paddock-level livestock mortality rates by cohort for all farms in REGION_ID = 3030, combining yearly death counts (numerator) with yearly animal exposure (denominator). Includes fundamental epidemiological rate (deaths per animal-day), population-based yearly mortality (deaths per average headcount), and crude cohort mortality (unique deaths per unique animals exposed), with standard scaling factors for reporting.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_YEAR",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_YEAR",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 19584,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_paddock_death_rates_region_3030_2026-09-07.csv",
+      "seconds": 197.2
+    },
+    "AW_ACTIVE_FARMS_THI_SEVERITY_TEMP": {
+      "kind": "table",
+      "created_on": "2026-05-06 16:34:44.544000+10:00",
+      "rows_meta": 345114,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "MAJOR_AGG",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAX_TEMP_THI",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MIN_TEMP_THI",
+          "type": "FLOAT"
+        },
+        {
+          "name": "SEVERITY_LEVEL",
+          "type": "NUMBER(1,0)"
+        },
+        {
+          "name": "SEVERITY_LABEL",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "RECOVERY_FAILED",
+          "type": "BOOLEAN"
+        }
+      ],
+      "rows": 345114,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/aw_active_farms_thi_severity_temp_2026-09-07.csv",
+      "seconds": 3.3
+    },
+    "FARM_WATER_METRICS": {
+      "kind": "table",
+      "created_on": "2026-01-29 15:18:44.517000+11:00",
+      "rows_meta": 59,
+      "comment": "",
+      "columns": [
+        {
+          "name": "ENCRYPTED_FARM_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "AVERAGE_DISTANCE",
+          "type": "NUMBER(38,14)"
+        },
+        {
+          "name": "MAX_DISTANCE",
+          "type": "NUMBER(38,14)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,16)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,16)"
+        },
+        {
+          "name": "WHOLE_FARM_COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,19)"
+        },
+        {
+          "name": "WHOLE_FARM_COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,19)"
+        },
+        {
+          "name": "NUM_WATER_SOURCES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_TROUGHS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_DAMS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_GATES_OPEN",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_COMPONENTS",
+          "type": "NUMBER(38,1)"
+        },
+        {
+          "name": "NUM_SINGLE_WATER_SOURCE_PADDOCKS",
+          "type": "NUMBER(38,1)"
+        },
+        {
+          "name": "NUM_MULTIPLE_WATER_SOURCE_PADDOCKS",
+          "type": "NUMBER(38,1)"
+        },
+        {
+          "name": "NUM_PADDOCKS_IN_COMPONENTS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS_WITH_WATER_ACCESS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS_TOTAL",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROPORTION_PADDOCKS_WITH_WATER",
+          "type": "NUMBER(38,19)"
+        }
+      ],
+      "rows": 59,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/farm_water_metrics_2026-09-07.csv",
+      "seconds": 0.3
+    },
+    "FLAGGED_FATE_DETAILS": {
+      "kind": "table",
+      "created_on": "2026-07-13 15:19:58.809000+10:00",
+      "rows_meta": 2190,
+      "comment": "This table contains deduplicated fate details that have been manually assessed as representing a \"real\" mortality event occurring in the month of the record, versus an administrative entry, animal missing for a long time (can't be confident of month of death) etc.",
+      "columns": [
+        {
+          "name": "FATE_DETAILS",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "FLAGGED",
+          "type": "NUMBER(38,0)"
+        }
+      ],
+      "rows": 2190,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/flagged_fate_details_2026-09-07.csv",
+      "seconds": 0.3
+    },
+    "IAM_MORTALITY_STUDY_COHORT_BIOMASS_MONTHLY_DEV": {
+      "kind": "table",
+      "created_on": "2026-08-17 14:20:50.822000+10:00",
+      "rows_meta": 90216,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "COHORT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_STRICT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_NEAREST",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS_WITH_BIOMASS_LINTERP",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_GRAZING",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_GRAZING",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_YARD",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_YARD",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_PEN",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_PEN",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_FEEDLOT",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_FEEDLOT",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_GREEN_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_STRICT_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_DRY_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_TOTAL_NEAREST_LANEWAY",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "COHORT_GREEN_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_DRY_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        },
+        {
+          "name": "COHORT_TOTAL_LINTERP_LANEWAY",
+          "type": "NUMBER(38,12)"
+        }
+      ],
+      "rows": 90216,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_biomass_monthly_dev_2026-09-07.csv",
+      "seconds": 4.1
+    },
+    "IAM_MORTALITY_STUDY_COHORT_DENSITY_MONTHLY_DEV": {
+      "kind": "table",
+      "created_on": "2026-08-17 14:15:08.240000+10:00",
+      "rows_meta": 90216,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "COHORT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_GRAZING_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_YARD_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_PEN_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_FEEDLOT_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_LANEWAY_ANIMAL_DAYS",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_GRAZING",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_YARD",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_PEN",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_FEEDLOT",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_IAM_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_CATTLE_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_DENSITY_ALL_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_IAM_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_CATTLE_LANEWAY",
+          "type": "FLOAT"
+        },
+        {
+          "name": "COHORT_MJ_LOAD_ALL_LANEWAY",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 90216,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_density_monthly_dev_2026-09-07.csv",
+      "seconds": 3.3
+    },
+    "IAM_MORTALITY_STUDY_COHORT_PADDOCK_SEGMENTS_DEV": {
+      "kind": "table",
+      "created_on": "2026-08-17 13:52:18.887000+10:00",
+      "rows_meta": 8453748,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "LIVESTOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "MAJOR_CATEGORY",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEGMENT_START",
+          "type": "DATE"
+        },
+        {
+          "name": "SEGMENT_END",
+          "type": "DATE"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        }
+      ],
+      "rows": 8453748,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_cohort_paddock_segments_dev_2026-09-07.csv",
+      "seconds": 77.9
+    },
+    "IAM_MORTALITY_STUDY_PADDOCK_BIOMASS_MONTHLY_DEV": {
+      "kind": "table",
+      "created_on": "2026-08-17 14:11:58.399000+10:00",
+      "rows_meta": 386316,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "DATE"
+        },
+        {
+          "name": "LANDSIZE_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "PASTURE_STATE_GROUP",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GREEN_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "DRY_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_STRICT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROVENANCE_STRICT",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_STRICT_DAYS",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "GREEN_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "DRY_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_NEAREST",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROVENANCE_NEAREST",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_NEAREST_DAYS",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "GREEN_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DRY_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "TOTAL_LINTERP",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP_DAYS_BEFORE",
+          "type": "NUMBER(9,0)"
+        },
+        {
+          "name": "PROVENANCE_LINTERP_DAYS_AFTER",
+          "type": "NUMBER(9,0)"
+        }
+      ],
+      "rows": 386316,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_paddock_biomass_monthly_dev_2026-09-07.csv",
+      "seconds": 6.0
+    },
+    "IAM_MORTALITY_STUDY_PADDOCK_DENSITY_DAILY_DEV": {
+      "kind": "table",
+      "created_on": "2026-08-17 13:51:32.820000+10:00",
+      "rows_meta": 11761176,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "OBSERVATION_DATE",
+          "type": "DATE"
+        },
+        {
+          "name": "LANDSIZE_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "PASTURE_STATE_GROUP",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "IAM_CATTLE_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_CATTLE_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_SHEEP_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "IAM_SHEEP_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_CATTLE_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_CATTLE_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_SHEEP_HEAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "MOB_SHEEP_MJ",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_HEAD_COUNT",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "TOTAL_MJ_LOAD",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "HAS_IAM_CATTLE",
+          "type": "NUMBER(1,0)"
+        },
+        {
+          "name": "DENSITY_PER_HA",
+          "type": "FLOAT"
+        },
+        {
+          "name": "MJ_LOAD_PER_HA",
+          "type": "FLOAT"
+        }
+      ],
+      "rows": 11761176,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_paddock_density_daily_dev_2026-09-07.csv",
+      "seconds": 106.7
+    },
+    "IAM_MORTALITY_STUDY_QUALIFYING_FARMS_DEV": {
+      "kind": "table",
+      "created_on": "2026-04-15 13:38:55.975000+10:00",
+      "rows_meta": 260,
+      "comment": "Farms qualifying for the broadscale mortality study. Inclusion criteria: (1) farm exists in GLOBAL_FARMS with a valid REGION_ID and COUNTRY = AU, (2) farm has IAM death records in each of 2023, 2024, and 2025, (3) farm has IAM paddock load history with stays starting in each of 2023, 2024, and 2025. This view is the single source of truth for study population filtering.",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "REGION_ID",
+          "type": "NUMBER(38,5)"
+        }
+      ],
+      "rows": 260,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/iam_mortality_study_qualifying_farms_dev_2026-09-07.csv",
+      "seconds": 0.2
+    },
+    "MONTHLY_ANIMALS_PER_PADDOCK_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:35:41.993000+11:00",
+      "rows_meta": 59609,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 59609,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_animals_per_paddock_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.7
+    },
+    "MONTHLY_DEATHS_PER_PADDOCK_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:36:44.164000+11:00",
+      "rows_meta": 673,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(8388608)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 673,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_deaths_per_paddock_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.1
+    },
+    "MONTHLY_FARM_DEATH_RATES_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:48:38.748000+11:00",
+      "rows_meta": 19410,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(36,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(36,6)"
+        }
+      ],
+      "rows": 19410,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_farm_death_rates_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.1
+    },
+    "MONTHLY_PADDOCK_DEATH_RATES_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:43:12.864000+11:00",
+      "rows_meta": 59609,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_MONTH",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_MONTH",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_MONTH",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 59609,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/monthly_paddock_death_rates_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.7
+    },
+    "PADDOCK_WATER_METRICS": {
+      "kind": "table",
+      "created_on": "2026-01-29 15:19:39.408000+11:00",
+      "rows_meta": 1019,
+      "comment": "",
+      "columns": [
+        {
+          "name": "ENCRYPTED_FARM_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "UNIT_TYPE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "ENCRYPTED_PADDOCK_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CONNECTED_PADDOCK_IDS",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "AVERAGE_DISTANCE",
+          "type": "NUMBER(38,15)"
+        },
+        {
+          "name": "MAX_DISTANCE",
+          "type": "NUMBER(38,15)"
+        },
+        {
+          "name": "NUM_WATER_SOURCES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_TROUGHS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_DAMS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_OPEN_GATES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,17)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,16)"
+        }
+      ],
+      "rows": 1019,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/paddock_water_metrics_2026-09-07.csv",
+      "seconds": 0.7
+    },
+    "WATER_METRICS_FARM_SUBSET": {
+      "kind": "table",
+      "created_on": "2026-01-13 10:31:01.564000+11:00",
+      "rows_meta": 6,
+      "comment": "",
+      "columns": [
+        {
+          "name": "ENCRYPTED_FARM_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "AVERAGE_DISTANCE",
+          "type": "NUMBER(38,8)"
+        },
+        {
+          "name": "MAX_DISTANCE",
+          "type": "NUMBER(38,7)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,2)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,2)"
+        },
+        {
+          "name": "WHOLE_FARM_COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,2)"
+        },
+        {
+          "name": "WHOLE_FARM_COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,2)"
+        },
+        {
+          "name": "NUM_WATER_SOURCES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_TROUGHS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_DAMS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_GATES_OPEN",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_COMPONENTS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_SINGLE_WATER_SOURCE_PADDOCKS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_MULTIPLE_WATER_SOURCE_PADDOCKS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS_IN_COMPONENTS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS_WITH_WATER_ACCESS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS_TOTAL",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "PROPORTION_PADDOCKS_WITH_WATER",
+          "type": "NUMBER(38,2)"
+        }
+      ],
+      "rows": 6,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/water_metrics_farm_subset_2026-09-07.csv",
+      "seconds": 0.3
+    },
+    "WATER_METRICS_PADDOCK_SUBSET": {
+      "kind": "table",
+      "created_on": "2026-01-13 10:47:30.962000+11:00",
+      "rows_meta": 101,
+      "comment": "",
+      "columns": [
+        {
+          "name": "ENCRYPTED_FARM_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "UNIT_TYPE",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "ENCRYPTED_PADDOCK_ID",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "CONNECTED_PADDOCK_IDS",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "AVERAGE_DISTANCE",
+          "type": "NUMBER(38,8)"
+        },
+        {
+          "name": "MAX_DISTANCE",
+          "type": "NUMBER(38,7)"
+        },
+        {
+          "name": "NUM_WATER_SOURCES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_TROUGHS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_DAMS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_OPEN_GATES",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "NUM_PADDOCKS",
+          "type": "NUMBER(38,0)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_1500M",
+          "type": "NUMBER(38,2)"
+        },
+        {
+          "name": "COVERAGE_WITHIN_5000M",
+          "type": "NUMBER(38,2)"
+        }
+      ],
+      "rows": 101,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/water_metrics_paddock_subset_2026-09-07.csv",
+      "seconds": 0.4
+    },
+    "YEARLY_ANIMALS_PER_PADDOCK_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:38:53.931000+11:00",
+      "rows_meta": 20332,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 20332,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_animals_per_paddock_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.1
+    },
+    "YEARLY_DEATHS_PER_PADDOCK_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:40:27.383000+11:00",
+      "rows_meta": 556,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(8388608)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        }
+      ],
+      "rows": 556,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_deaths_per_paddock_region_3030_12032026_2026-09-07.csv",
+      "seconds": 2.4
+    },
+    "YEARLY_FARM_DEATH_RATES_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:28:12.752000+11:00",
+      "rows_meta": 3170,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(30,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(36,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_YEAR",
+          "type": "NUMBER(38,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_YEAR",
+          "type": "NUMBER(36,6)"
+        }
+      ],
+      "rows": 3170,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_farm_death_rates_region_3030_12032026_2026-09-07.csv",
+      "seconds": 2.9
+    },
+    "YEARLY_PADDOCK_DEATH_RATES_REGION_3030_12032026": {
+      "kind": "table",
+      "created_on": "2026-03-12 14:45:53.155000+11:00",
+      "rows_meta": 20332,
+      "comment": "",
+      "columns": [
+        {
+          "name": "FARM_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "PADDOCK_ID",
+          "type": "BINARY(64)"
+        },
+        {
+          "name": "CALENDAR_YEAR",
+          "type": "TIMESTAMP_NTZ(9)"
+        },
+        {
+          "name": "AGE_CLASS",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "SPECIES",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "SEX",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "BREED",
+          "type": "VARCHAR(16777216)"
+        },
+        {
+          "name": "TOTAL_ANIMAL_DAYS",
+          "type": "NUMBER(21,0)"
+        },
+        {
+          "name": "AVERAGE_HEAD_COUNT",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "UNIQUE_HEAD_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATH_COUNT",
+          "type": "NUMBER(18,0)"
+        },
+        {
+          "name": "DEATHS_PER_ANIMAL_DAY",
+          "type": "NUMBER(24,6)"
+        },
+        {
+          "name": "DEATHS_PER_100_ANIMAL_DAYS",
+          "type": "NUMBER(27,6)"
+        },
+        {
+          "name": "DEATHS_PER_1000_ANIMAL_DAYS",
+          "type": "NUMBER(28,6)"
+        },
+        {
+          "name": "DEATHS_PER_10000_ANIMAL_DAYS",
+          "type": "NUMBER(29,6)"
+        },
+        {
+          "name": "DEATHS_PER_AVERAGE_HEADCOUNT_YEAR",
+          "type": "NUMBER(30,6)"
+        },
+        {
+          "name": "UNIQUE_DEATHS_PER_UNIQUE_HEADCOUNT_YEAR",
+          "type": "NUMBER(24,6)"
+        }
+      ],
+      "rows": 20332,
+      "truncated": false,
+      "path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/sustainability/yearly_paddock_death_rates_region_3030_12032026_2026-09-07.csv",
+      "seconds": 1.6
+    }
+  }
+}

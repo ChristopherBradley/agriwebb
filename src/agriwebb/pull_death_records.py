@@ -31,8 +31,7 @@ import snowflake.connector
 
 from credentials import password
 
-REPO = Path(__file__).resolve().parents[2]
-outdir = REPO / "data" / "raw" / "agriwebb"
+outdir = Path("/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb")
 outdir.mkdir(parents=True, exist_ok=True)
 today = datetime.date.today().isoformat()
 

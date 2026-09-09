@@ -1,0 +1,19 @@
+#!/bin/bash
+# See src/agriwebb/diagnose_2624_vs_2390.py docstring. Local CSVs only, normal queue.
+#   qsub pbs_scripts/diagnose_2624_vs_2390.pbs
+#PBS -N diag_2624_2390
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:15:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/diagnose_2624_vs_2390.py > output/data-scoping/diagnose_2624_vs_2390.log 2>&1

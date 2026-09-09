@@ -1,0 +1,21 @@
+#!/bin/bash
+# Same as pull_paddock_duration_iam.pbs, but on copyq -- NCI's queue for jobs needing external
+# network access, since the normal queue's compute nodes have no internet route to Snowflake at
+# all (confirmed 2026-08-31, clean connection-refused, no Duo push spent).
+#   qsub pbs_scripts/pull_paddock_duration_iam_copyq.pbs
+#PBS -N paddock_dur_iam_copyq
+#PBS -l mem=4GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:45:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/pull_paddock_duration_iam.py > output/data-scoping/pull_paddock_duration_iam_live.log 2>&1

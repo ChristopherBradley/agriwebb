@@ -1,0 +1,21 @@
+#!/bin/bash
+# Local CSVs only (no Snowflake), normal queue. Mem matched to build_paddock_deaths.pbs since it
+# loads the same paddock_duration_iam (2.2M rows) + load-histories inputs and reuses its
+# attribution functions.
+#   qsub pbs_scripts/test_premortem_moves.pbs
+#PBS -N premortem_moves
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/test_premortem_moves.py > output/data-scoping/premortem_moves_live.log 2>&1

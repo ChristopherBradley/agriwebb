@@ -1,0 +1,349 @@
+{
+  "fate_classes": [
+    {
+      "fate_class": "admin_nondeath",
+      "records": 7,
+      "head": 121.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "attrition_estimate",
+      "records": 2,
+      "head": 3.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "blank",
+      "records": 9314,
+      "head": 62460.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "euthanasia",
+      "records": 601,
+      "head": 2187.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "lost_missing",
+      "records": 163,
+      "head": 2386.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "other",
+      "records": 5262,
+      "head": 24307.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "ration_slaughter",
+      "records": 47,
+      "head": 362.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "transit",
+      "records": 19,
+      "head": 28.0,
+      "stream": "mob"
+    },
+    {
+      "fate_class": "admin_nondeath",
+      "records": 18,
+      "head": 18.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "attrition_estimate",
+      "records": 2,
+      "head": 2.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "blank",
+      "records": 193,
+      "head": 193.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "euthanasia",
+      "records": 44,
+      "head": 44.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "lost_missing",
+      "records": 11,
+      "head": 11.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "other",
+      "records": 499,
+      "head": 499.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "ration_slaughter",
+      "records": 11,
+      "head": 11.0,
+      "stream": "iam"
+    },
+    {
+      "fate_class": "transit",
+      "records": 2,
+      "head": 2.0,
+      "stream": "iam"
+    }
+  ],
+  "suspect_nondeath": {
+    "classes": [
+      "admin_nondeath",
+      "attrition_estimate",
+      "lost_missing",
+      "ration_slaughter",
+      "transit"
+    ],
+    "records": 282,
+    "head": 2944.0,
+    "share_of_head": 0.031780987542371054,
+    "note": "upper bound on his warning #4 within THIS cohort; euthanasia excluded (a real death)"
+  },
+  "blank_text": {
+    "records": 9507,
+    "head": 62653.0,
+    "note": "no FATE_REASON and no FATE_DETAILS -- unclassifiable either way"
+  },
+  "bulk_records": {
+    "threshold_head": 20,
+    "records": 913,
+    "head": 53161.0,
+    "share_of_head": 0.5738821598980935,
+    "max_single_record_head": 610.0,
+    "head_count_method": {
+      "count": 15406,
+      "rate": 8,
+      "nan": 1
+    },
+    "rate_method_head": 106.0
+  },
+  "paddock_title_classes_all_beta": {
+    "other": 7709,
+    "yards_infra": 1440,
+    "lost_stray": 233,
+    "death_disposal": 61,
+    "sick_hospital": 28
+  },
+  "deaths_by_paddock_title_class": [
+    {
+      "title_class": "death_disposal",
+      "records": 77,
+      "head": 499.0,
+      "paddocks": 15,
+      "share_of_attributed_head": 0.005651893214330211
+    },
+    {
+      "title_class": "lost_stray",
+      "records": 563,
+      "head": 7023.0,
+      "paddocks": 94,
+      "share_of_attributed_head": 0.07954558325499213
+    },
+    {
+      "title_class": "other",
+      "records": 13588,
+      "head": 69169.0,
+      "paddocks": 2522,
+      "share_of_attributed_head": 0.7834384804449025
+    },
+    {
+      "title_class": "sick_hospital",
+      "records": 38,
+      "head": 74.0,
+      "paddocks": 12,
+      "share_of_attributed_head": 0.000838156508738348
+    },
+    {
+      "title_class": "unmatched_paddock",
+      "records": 15,
+      "head": 44.0,
+      "paddocks": 11,
+      "share_of_attributed_head": 0.0004983633295200987
+    },
+    {
+      "title_class": "yards_infra",
+      "records": 1491,
+      "head": 11480.0,
+      "paddocks": 350,
+      "share_of_attributed_head": 0.13002752324751668
+    }
+  ],
+  "deaths_by_confined_pasture_state": {
+    "False": {
+      "records": 14823,
+      "head": 83861.0,
+      "paddocks": 2791
+    },
+    "True": {
+      "records": 949,
+      "head": 4428.0,
+      "paddocks": 213
+    }
+  },
+  "head_crosstab_title_x_fate": {
+    "admin_nondeath": {
+      "death_disposal": 0.0,
+      "lost_stray": 0.0,
+      "other": 59.0,
+      "sick_hospital": 1.0,
+      "unmatched_paddock": 0.0,
+      "yards_infra": 76.0
+    },
+    "attrition_estimate": {
+      "death_disposal": 0.0,
+      "lost_stray": 2.0,
+      "other": 2.0,
+      "sick_hospital": 0.0,
+      "unmatched_paddock": 0.0,
+      "yards_infra": 1.0
+    },
+    "blank": {
+      "death_disposal": 424.0,
+      "lost_stray": 3549.0,
+      "other": 48106.0,
+      "sick_hospital": 20.0,
+      "unmatched_paddock": 6.0,
+      "yards_infra": 8407.0
+    },
+    "euthanasia": {
+      "death_disposal": 1.0,
+      "lost_stray": 111.0,
+      "other": 2037.0,
+      "sick_hospital": 4.0,
+      "unmatched_paddock": 1.0,
+      "yards_infra": 73.0
+    },
+    "lost_missing": {
+      "death_disposal": 0.0,
+      "lost_stray": 943.0,
+      "other": 1225.0,
+      "sick_hospital": 13.0,
+      "unmatched_paddock": 0.0,
+      "yards_infra": 81.0
+    },
+    "other": {
+      "death_disposal": 74.0,
+      "lost_stray": 2366.0,
+      "other": 17450.0,
+      "sick_hospital": 35.0,
+      "unmatched_paddock": 37.0,
+      "yards_infra": 2784.0
+    },
+    "ration_slaughter": {
+      "death_disposal": 0.0,
+      "lost_stray": 51.0,
+      "other": 264.0,
+      "sick_hospital": 1.0,
+      "unmatched_paddock": 0.0,
+      "yards_infra": 56.0
+    },
+    "transit": {
+      "death_disposal": 0.0,
+      "lost_stray": 1.0,
+      "other": 26.0,
+      "sick_hospital": 0.0,
+      "unmatched_paddock": 0.0,
+      "yards_infra": 2.0
+    }
+  },
+  "cover_by_paddock_title_class": [
+    {
+      "title_class": "death_disposal",
+      "paddocks": 35,
+      "mean_cover_pp10": 0.9957242369510896,
+      "median_cover_pp10": 0.322685219027399
+    },
+    {
+      "title_class": "lost_stray",
+      "paddocks": 176,
+      "mean_cover_pp10": 0.7679332273233928,
+      "median_cover_pp10": 0.14916936251734053
+    },
+    {
+      "title_class": "other",
+      "paddocks": 5614,
+      "mean_cover_pp10": 0.6840610096064963,
+      "median_cover_pp10": 0.195303239506771
+    },
+    {
+      "title_class": "sick_hospital",
+      "paddocks": 21,
+      "mean_cover_pp10": 1.132081598752816,
+      "median_cover_pp10": 0.231081711025771
+    },
+    {
+      "title_class": "yards_infra",
+      "paddocks": 946,
+      "mean_cover_pp10": 0.706402716488494,
+      "median_cover_pp10": 0.2123103445583495
+    }
+  ],
+  "mortality_rate_by_title_class": [
+    {
+      "title_class": "death_disposal",
+      "paddocks": 23,
+      "mean_rate": 0.07444390257198287,
+      "median_rate": 0.0,
+      "mean_cover": 0.7870578511925236
+    },
+    {
+      "title_class": "lost_stray",
+      "paddocks": 48,
+      "mean_rate": 0.3821334151629758,
+      "median_rate": 0.02951275848962242,
+      "mean_cover": 0.502777874697027
+    },
+    {
+      "title_class": "other",
+      "paddocks": 3629,
+      "mean_rate": 0.0720150253509793,
+      "median_rate": 0.0,
+      "mean_cover": 0.6228406246423632
+    },
+    {
+      "title_class": "sick_hospital",
+      "paddocks": 6,
+      "mean_rate": 0.02591195440183276,
+      "median_rate": 0.0,
+      "mean_cover": 0.5876910751151714
+    },
+    {
+      "title_class": "yards_infra",
+      "paddocks": 279,
+      "mean_rate": 0.09201900997946702,
+      "median_rate": 0.010278020453260702,
+      "mean_cover": 0.5764043743376576
+    }
+  ],
+  "farm_concentration": {
+    "farms_with_any_attributed_death": 95,
+    "head_share_top_5_farms": 0.4338366047865532,
+    "head_share_top_10_farms": 0.6747046630950628,
+    "head_share_top_20_farms": 0.8790449546376106,
+    "farms_ge_100_head": 41,
+    "farms_ge_500_head": 26
+  },
+  "candidate_clean_farms": {
+    "criteria": ">=100 attributed head, <5% suspect-text head, no deaths in special-purpose paddocks, <10% cross-source-disagreement head",
+    "farms": 7,
+    "head": 13088.0,
+    "share_of_all_attributed_head": 0.14824043765361483,
+    "paddocks": 303
+  },
+  "provenance": {
+    "death_pull_date": "2026-09-07",
+    "mob_path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/death_records_mob_2026-09-07.csv",
+    "iam_path": "/g/data/xe2/cb8590/agriwebb-data/raw/agriwebb/death_records_iam_2026-09-07.csv"
+  }
+}

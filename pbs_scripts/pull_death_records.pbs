@@ -1,0 +1,23 @@
+#!/bin/bash
+# Fresh Snowflake pull of DEATH_RECORD_IAM, DEATH_RECORD_MOB, PADDOCK_LOAD_HISTORIES for the
+# beta-farm cohort, on copyq (compute nodes on the normal queue have no internet route to
+# Snowflake at all -- see nci-pbs-not-login-node memory). Duo MFA fires the instant connect()
+# runs; stdout is redirected to a file on shared storage ourselves so it can be tailed live from
+# the login node to know exactly when to check for the push.
+#   qsub pbs_scripts/pull_death_records.pbs
+#PBS -N pull_death_records
+#PBS -l mem=4GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=01:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/pull_death_records.py > output/data-scoping/pull_death_records_live.log 2>&1

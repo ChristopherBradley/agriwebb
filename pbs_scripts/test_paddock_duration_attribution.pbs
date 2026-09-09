@@ -1,0 +1,21 @@
+#!/bin/bash
+# Local-only (no Snowflake) test of whether PADDOCK_DURATION_MOB improves death-attribution vs
+# the existing 44% (mob) PADDOCK_LOAD_HISTORIES baseline. Run via PBS, not the login node -- the
+# naive join got OOM-killed twice directly on the login node (shared, 138/250GB used by others).
+#   qsub pbs_scripts/test_paddock_duration_attribution.pbs
+#PBS -N paddock_duration_attr
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:20:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/test_paddock_duration_attribution.py

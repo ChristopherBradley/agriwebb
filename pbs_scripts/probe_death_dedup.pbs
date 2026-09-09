@@ -1,0 +1,21 @@
+#!/bin/bash
+# Check DEATH_RECORD_MOB/_IAM row duplication for the beta-farm-scoped pull -- see
+# src/agriwebb/probe_death_dedup.py docstring. copyq since normal has no internet route to
+# Snowflake (confirmed 2026-08-31).
+#   qsub pbs_scripts/probe_death_dedup.pbs
+#PBS -N probe_death_dedup
+#PBS -l mem=4GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/probe_death_dedup.py > output/data-scoping/probe_death_dedup.log 2>&1

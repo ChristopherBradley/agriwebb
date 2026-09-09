@@ -1,0 +1,25 @@
+#!/bin/bash
+# Shadow-distance experiment, final analysis (2026-09-01). Builds the pixel-scene long table
+# across all 30 pilot paddocks and runs Phase A (isotropic decay curve) + Phase B1/B2
+# (shadow-vs-biology diagnostics). Moved to PBS after an interactive login-node run got
+# OOM-killed (exit 137) ~40s in, building the concatenated long table -- see
+# agriwebb-shadow-distance-pilot memory for the mem-sizing rule this follows. First PBS attempt
+# at 8GB got a real OOM-kill (RSS ~8.0GB); second at 16GB got through building the 59.6M-row long
+# table + Phase A but died in Phase B1's low/high-sun subsetting (RSS 17.1GB, vmem 19.9GB, still
+# rising with Phase B2 unrun) -- raised straight to 32GB on that trend rather than creeping again.
+#   qsub pbs_scripts/analyze_shadow_distance.pbs
+#PBS -N shadow_distance_analysis
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python3 -u src/agriwebb/analyze_shadow_distance.py

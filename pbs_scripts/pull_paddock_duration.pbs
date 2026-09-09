@@ -1,0 +1,25 @@
+#!/bin/bash
+# Fresh Snowflake pull of PADDOCK_DURATION_MOB and PADDOCK_DURATION_IAM (inline, unchunked) for
+# the beta-farm cohort, on copyq (see nci-pbs-not-login-node memory -- the normal queue's compute
+# nodes have no internet route to Snowflake). MOB has completed inline before without issue; IAM
+# may time out or OOM at this scale -- if so, fall back to the chunked
+# pull_paddock_duration_iam.py / .pbs, which is designed to resume from partial progress. Duo MFA
+# fires the instant connect() runs; stdout is redirected to a file on shared storage ourselves so
+# it can be tailed live from the login node to know exactly when to check for the push.
+#   qsub pbs_scripts/pull_paddock_duration.pbs
+#PBS -N pull_paddock_dur
+#PBS -l mem=4GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=01:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/pull_paddock_duration.py > output/data-scoping/pull_paddock_duration_live.log 2>&1

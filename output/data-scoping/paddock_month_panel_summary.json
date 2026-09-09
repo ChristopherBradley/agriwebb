@@ -1,0 +1,92 @@
+{
+  "window": "2019-01 -> 2026-06",
+  "events_file": "death_events_2026-09-07_SENSITIVE.parquet",
+  "panel_rows": 176626,
+  "panel_paddocks": 6880,
+  "panel_farms": 106,
+  "orphan_death_paddock_months": 638,
+  "orphan_death_head": 1062.0,
+  "analysis_ready_rows": 114796,
+  "analysis_ready_paddocks": 3361,
+  "analysis_ready_farms": 37,
+  "analysis_ready_animal_days": 581905166.0,
+  "shade_thresholds_m2_per_head": {
+    "sheep": [
+      0.4,
+      2.0
+    ],
+    "cattle": [
+      1.5,
+      3.0
+    ]
+  },
+  "deaths_head_raw": 63629.0,
+  "death_records_raw": 11297,
+  "deaths_head_clean": 45914.0,
+  "death_records_clean": 8980,
+  "deaths_head_arm1": 42397.0,
+  "death_records_arm1": 8569,
+  "deaths_head_arm7": 37036.0,
+  "death_records_arm7": 7181,
+  "deaths_head_arm7r": 61039.0,
+  "death_records_arm7r": 11029,
+  "shade_class_table": [
+    {
+      "shade_class": "none",
+      "paddock_months": 28697,
+      "paddocks": 1099,
+      "farms": 34,
+      "animal_days": 132000134,
+      "deaths_head": 10014.0,
+      "death_records": 2306.0,
+      "deaths_per_1000_ad": 0.0759
+    },
+    {
+      "shade_class": "limited",
+      "paddock_months": 9763,
+      "paddocks": 879,
+      "farms": 35,
+      "animal_days": 86063031,
+      "deaths_head": 4656.0,
+      "death_records": 985.0,
+      "deaths_per_1000_ad": 0.0541
+    },
+    {
+      "shade_class": "ample",
+      "paddock_months": 76336,
+      "paddocks": 2524,
+      "farms": 37,
+      "animal_days": 363842001,
+      "deaths_head": 27727.0,
+      "death_records": 5278.0,
+      "deaths_per_1000_ad": 0.0762
+    }
+  ],
+  "farms_with_within_variation": 36,
+  "farms_total": 37,
+  "negative_control_rows": 6202,
+  "negative_control_deaths_head": 2638.0,
+  "negative_control_table": [
+    {
+      "shade_class": "none",
+      "paddock_months": 2820,
+      "paddocks": 319,
+      "animal_days": 9749786,
+      "deaths_head": 1144.0
+    },
+    {
+      "shade_class": "limited",
+      "paddock_months": 508,
+      "paddocks": 123,
+      "animal_days": 1715201,
+      "deaths_head": 146.0
+    },
+    {
+      "shade_class": "ample",
+      "paddock_months": 2874,
+      "paddocks": 242,
+      "animal_days": 4063815,
+      "deaths_head": 1348.0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+#!/bin/bash
+# Root-cause investigation for mob-death paddock disagreements between PADDOCK_LOAD_HISTORIES
+# and PADDOCK_DURATION -- see src/agriwebb/diagnose_mob_paddock_disagreement.py docstring.
+#   qsub pbs_scripts/diagnose_mob_paddock_disagreement.pbs
+#PBS -N diagnose_mob_disagreement
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/diagnose_mob_paddock_disagreement.py > output/data-scoping/diagnose_mob_paddock_disagreement.log 2>&1

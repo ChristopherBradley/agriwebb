@@ -1,0 +1,48 @@
+{
+  "beta_farms": 114,
+  "qualifying_beta_farms": 37,
+  "thi_coverage": 0.9667528144027334,
+  "spei_coverage": 0.9626352446449691,
+  "farms_with_shade_summary": 37,
+  "baseline_by_species": [
+    {
+      "SPECIES": "Cattle",
+      "deaths": 1595,
+      "animal_days": 37490929,
+      "farms": 35,
+      "rows": 10435,
+      "head_years": 102645.0,
+      "annual_pct": 1.55
+    },
+    {
+      "SPECIES": "Sheep",
+      "deaths": 39310,
+      "animal_days": 265011877,
+      "farms": 32,
+      "rows": 11740,
+      "head_years": 725563.0,
+      "annual_pct": 5.42
+    }
+  ],
+  "power_all farm-months": {
+    "rows": 11740,
+    "deaths": 39310,
+    "farms": 32
+  },
+  "power_farm-months with >=1 THI>=79 day": {
+    "rows": 3818,
+    "deaths": 7728,
+    "farms": 31
+  },
+  "power_farm-months with >=1 3-day heatwave": {
+    "rows": 1921,
+    "deaths": 2447,
+    "farms": 23
+  },
+  "power_farm-months with SPEI-3 <= -1 (drought)": {
+    "rows": 2204,
+    "deaths": 8461,
+    "farms": 32
+  },
+  "n_farms_with_canopy_and_deaths": 37
+}

@@ -1,0 +1,22 @@
+#!/bin/bash
+# Unified paddock-death build -- see src/agriwebb/build_paddock_deaths.py docstring.
+# Local CSVs only, normal queue. Mem sized to match the earlier paddock_duration job, which
+# loads the same paddock_duration_iam.csv (976MB/2.2M rows) plus paddock_load_histories
+# (2.66M rows) at once.
+#   qsub pbs_scripts/build_paddock_deaths.pbs
+#PBS -N cover_sens
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/test_cover_sensitivity_clean.py > output/data-scoping/cover_sens_live.log 2>&1
