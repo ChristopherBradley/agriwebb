@@ -1,0 +1,10 @@
+{
+  "n_paddocks": 30,
+  "n_paddocks_canopy_closer_to_boundary": 17,
+  "fraction_paddocks_canopy_closer": 0.5666666666666667,
+  "mean_diff_m_canopy_minus_noncanopy": -2.8872040538769967,
+  "median_diff_m_canopy_minus_noncanopy": -0.5029592996975012,
+  "wilcoxon_signed_rank_stat": 172.0,
+  "wilcoxon_signed_rank_p": 0.22064675763249397,
+  "interpretation": "No strong systematic pattern of canopy being closer to the paddock boundary"
+}

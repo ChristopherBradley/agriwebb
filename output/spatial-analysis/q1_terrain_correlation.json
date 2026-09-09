@@ -1,0 +1,78 @@
+{
+  "n_paddocks": 24,
+  "outcome": "shift_from_full_pooled (LOO shift, larger = more this paddock drives the anomaly)",
+  "ZS_SLOPE_MEAN": {
+    "n": 24,
+    "pearson_r": 0.20439197322549466,
+    "pearson_p": 0.3380506302827001,
+    "spearman_r": 0.1643478260869565,
+    "spearman_p": 0.4428461512393397
+  },
+  "ZS_STEEP_FRAC": {
+    "n": 24,
+    "pearson_r": 0.15505701145392103,
+    "pearson_p": 0.46939535721081216,
+    "spearman_r": 0.25148603354775867,
+    "spearman_p": 0.23584943515066986
+  },
+  "ZS_RELIEF": {
+    "n": 24,
+    "pearson_r": 0.27984709309315364,
+    "pearson_p": 0.1853622445028881,
+    "spearman_r": 0.3521739130434782,
+    "spearman_p": 0.09145834490857087
+  },
+  "ZS_ELEV_MEAN": {
+    "n": 24,
+    "pearson_r": 0.1260103514470696,
+    "pearson_p": 0.557395909031303,
+    "spearman_r": 0.08521739130434783,
+    "spearman_p": 0.6921690316499881
+  },
+  "ZS_HLI": {
+    "n": 24,
+    "pearson_r": -0.2171814916985991,
+    "pearson_p": 0.3080118473651049,
+    "spearman_r": -0.26086956521739124,
+    "spearman_p": 0.21823795857184647
+  },
+  "ZS_CONCENTR": {
+    "n": 24,
+    "pearson_r": 0.13560667520951147,
+    "pearson_p": 0.5275183663382133,
+    "spearman_r": 0.025217391304347827,
+    "spearman_p": 0.9068896173989752
+  },
+  "excluding_outlier_paddock": {
+    "ZS_SLOPE_MEAN": {
+      "n": 23,
+      "pearson_r": 0.09571055660712378,
+      "pearson_p": 0.6639878943515286
+    },
+    "ZS_STEEP_FRAC": {
+      "n": 23,
+      "pearson_r": -0.05141781990477527,
+      "pearson_p": 0.8157665336614943
+    },
+    "ZS_RELIEF": {
+      "n": 23,
+      "pearson_r": 0.19635347548247514,
+      "pearson_p": 0.3692121452701207
+    },
+    "ZS_ELEV_MEAN": {
+      "n": 23,
+      "pearson_r": 0.13567509650717416,
+      "pearson_p": 0.5370672656581547
+    },
+    "ZS_HLI": {
+      "n": 23,
+      "pearson_r": 0.15184502224825874,
+      "pearson_p": 0.4891635130273497
+    },
+    "ZS_CONCENTR": {
+      "n": 23,
+      "pearson_r": 0.17967437917181947,
+      "pearson_p": 0.4120209085249519
+    }
+  }
+}
