@@ -1,0 +1,10 @@
+{
+  "phase": "done",
+  "round": 1,
+  "threadId": null,
+  "last_score": 7.0,
+  "last_verdict": "REVISE",
+  "status": "completed",
+  "timestamp": "2026-09-07T13:30:00",
+  "note": "Capped at 1 round (no Codex MCP; subagent reviewer used, matching the biomass refine-research precedent). Revision addresses all CRITICAL/IMPORTANT items; not re-scored. Topic: livestock-deaths Idea 2 (three-pipeline triangulation) -- uses output/refine-logs-livestock-deaths/, NOT output/refine-logs/, to avoid colliding with the biomass investigation's own completed refinement history in that directory."
+}
