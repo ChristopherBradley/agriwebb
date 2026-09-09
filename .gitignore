@@ -26,3 +26,19 @@ __pycache__/
 .env
 .venv/
 venv/
+
+# ---- Derived data products: never committed ----
+# 705 MB under output/experiment/data alone, and much of it is beta-farm operational
+# data (paddock load histories, feed-on-offer, CIBO biomass) covered by the same
+# research agreement as data/. Every one is regenerable by the build script named in
+# its consumer's docstring. No .parquet/.gpkg/.pkl has ever been tracked in this repo;
+# this makes that convention explicit rather than accidental.
+*.parquet
+*.gpkg
+*.pkl
+output/experiment/data/
+
+# ---- Row-level diagnostic exports ----
+# One row per real death record, keyed to encrypted paddock IDs. The aggregate .json
+# summaries next to them are counts only and ARE tracked.
+output/data-scoping/*.csv
