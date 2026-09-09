@@ -3,6 +3,14 @@
 Scoping exercise for the planned deaths-vs-tree-cover analysis on gadi. Pulled 2026-08-26 by
 `src/agriwebb/pull_death_records.py`, scoped to the 114 beta farms in `beta_records_2026-08-26.csv`.
 
+> **CORRECTION (2026-09-03).** The 44.0% mob / 9.8% iam attribution-rate figures below (and
+> the "individual-animal stream is effectively unusable" verdict built on them) divide a
+> correctly-deduplicated numerator by an un-deduplicated, ~2-9x-inflated denominator — see
+> `output/LIVESTOCK_DEATHS_ATTRIBUTION.md` for the full correction. **True rates are ~94.3%
+> (mob) and ~88.7% (iam).** The per-paddock death counts and gpkg built from this pipeline were
+> already correct (numerator-only bug); only the rate and the "iam is unusable" conclusion need
+> correcting. Read the rest of this file with that in mind.
+
 **Verdict: viable, but through the mob records only, and with a real denominator available.**
 2,614 paddocks with geometry carry at least one attributable death, against 890 M animal-days of
 exposure. The individual-animal stream is effectively unusable for this question (9.8 %
