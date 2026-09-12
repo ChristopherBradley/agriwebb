@@ -1,0 +1,21 @@
+#!/bin/bash
+# Smoke test of the literal production analysis script (agriwebb-pbs-smoketest-first): same code
+# path, small alpha profile / 5 leave-one-out refits / 99 Moran permutations.
+#   qsub pbs_scripts/run_shelter_mortality_analysis_smoketest.pbs
+#PBS -N shelter_smoke
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=01:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/run_shelter_mortality_analysis.py --smoke \
+  > output/data-scoping/shelter_mortality_analysis_smoke.log 2>&1

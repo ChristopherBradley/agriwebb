@@ -1,0 +1,223 @@
+{
+  "power_of_this_design": {
+    "RR 0.7": 0.82,
+    "RR 0.8": 0.38,
+    "RR 0.9": 0.14
+  },
+  "reading_note": "a null here is INCONCLUSIVE, not evidence of no effect",
+  "R004_reconciliation": {
+    "our_deaths": 41856.0,
+    "his_deaths": 40934.0,
+    "our_animal_days": 293272712.0,
+    "his_animal_days": 302512510.0,
+    "farms_compared": 37,
+    "deaths_pct_diff": 2.3,
+    "animal_days_pct_diff": -3.1
+  },
+  "R004_per_farm_ratio_quantiles": {
+    "deaths": {
+      "0.1": 0.908,
+      "0.5": 1.0,
+      "0.9": 1.067
+    },
+    "animal_days": {
+      "0.1": 0.924,
+      "0.5": 0.999,
+      "0.9": 1.02
+    }
+  },
+  "alpha_ml": 33.04745842763551,
+  "M2_primary": {
+    "ample_vs_none": {
+      "RR": 0.8627,
+      "lo": 0.6792,
+      "hi": 1.0959,
+      "p": 0.2263,
+      "n": 68060
+    },
+    "limited_vs_none": {
+      "RR": 1.0901,
+      "lo": 0.7955,
+      "hi": 1.494,
+      "p": 0.59143,
+      "n": 68060
+    },
+    "n_farms": 30,
+    "n_paddocks": 1810,
+    "deaths": 36040.0
+  },
+  "M2_vs_permutation_null": {
+    "null_95pct_body": [
+      0.737,
+      1.265
+    ],
+    "observed_RR": 0.8627,
+    "outside_null_body": false
+  },
+  "M3_G1_negative_control": {
+    "ample_vs_none": {
+      "RR": 1.2782,
+      "lo": 0.5145,
+      "hi": 3.1754,
+      "p": 0.59705,
+      "n": 5957
+    },
+    "limited_vs_none": {
+      "RR": 0.9458,
+      "lo": 0.3182,
+      "hi": 2.8115,
+      "p": 0.92011,
+      "n": 5957
+    },
+    "alpha_ml": 26.50572854919947,
+    "n_farms": 46
+  },
+  "M3_G2_mundlak": {
+    "within": {
+      "RR": 0.9106,
+      "lo": 0.7705,
+      "hi": 1.0762,
+      "p": 0.27185,
+      "n": 68060
+    },
+    "between": {
+      "RR": 0.7118,
+      "lo": 0.0721,
+      "hi": 7.0263,
+      "p": 0.77107,
+      "n": 68060
+    }
+  },
+  "M3_G4_moran": {
+    "knn4": {
+      "I": 0.2876,
+      "p_perm": 0.001,
+      "n": 1810
+    },
+    "knn8": {
+      "I": 0.299,
+      "p_perm": 0.001,
+      "n": 1810
+    },
+    "knn16": {
+      "I": 0.2654,
+      "p_perm": 0.001,
+      "n": 1810
+    }
+  },
+  "M3_G5_by_state": {
+    "New South Wales": {
+      "RR": 0.7763,
+      "lo": 0.5103,
+      "hi": 1.1811,
+      "p": 0.23697,
+      "n": 30816
+    },
+    "Tasmania": {
+      "RR": 0.8393,
+      "lo": 0.6791,
+      "hi": 1.0374,
+      "p": 0.10523,
+      "n": 9870
+    },
+    "Victoria": {
+      "RR": 0.7405,
+      "lo": 0.5098,
+      "hi": 1.0755,
+      "p": 0.11462,
+      "n": 19988
+    }
+  },
+  "M3_G5_leave_one_farm_out": {
+    "n": 30,
+    "min": 0.829,
+    "max": 0.9392,
+    "sign_flips": 0
+  },
+  "M4_robustness": {
+    "outcome=deaths_head_clean": {
+      "RR": 0.9333,
+      "lo": 0.7423,
+      "hi": 1.1733,
+      "p": 0.55439,
+      "n": 68060
+    },
+    "outcome=deaths_head_arm7": {
+      "RR": 0.7948,
+      "lo": 0.6074,
+      "hi": 1.04,
+      "p": 0.09405,
+      "n": 68060
+    },
+    "outcome=deaths_head_arm7r": {
+      "RR": 1.0784,
+      "lo": 0.7287,
+      "hi": 1.5958,
+      "p": 0.70596,
+      "n": 68060
+    },
+    "outcome=death_records_arm1": {
+      "RR": 0.9697,
+      "lo": 0.8392,
+      "hi": 1.1204,
+      "p": 0.67645,
+      "n": 68060
+    },
+    "outcome=deaths_head_raw": {
+      "RR": 0.9862,
+      "lo": 0.6871,
+      "hi": 1.4156,
+      "p": 0.94004,
+      "n": 68060
+    },
+    "exposure=binary": {
+      "RR": 0.925,
+      "lo": 0.756,
+      "hi": 1.1318,
+      "p": 0.44905,
+      "n": 68060
+    },
+    "exposure=cover_pp10": {
+      "RR": 1.2477,
+      "lo": 1.0477,
+      "hi": 1.4858,
+      "p": 0.01303,
+      "n": 68060
+    },
+    "exposure=shadow_free": {
+      "RR": 0.998,
+      "lo": 0.9861,
+      "hi": 1.01,
+      "p": 0.74468,
+      "n": 68060
+    },
+    "mgmt=rotational": {
+      "RR": 0.9426,
+      "lo": 0.7639,
+      "hi": 1.163,
+      "p": 0.58119,
+      "n": 59485
+    },
+    "mgmt=set_stocked": {
+      "RR": 0.5602,
+      "lo": 0.2852,
+      "hi": 1.1001,
+      "p": 0.0924,
+      "n": 8575
+    },
+    "window=2023-2025": {
+      "RR": 1.0479,
+      "lo": 0.887,
+      "hi": 1.238,
+      "p": 0.5825,
+      "n": 33866
+    },
+    "species=all": {
+      "RR": 1.2731,
+      "lo": 0.9144,
+      "hi": 1.7725,
+      "p": 0.15275,
+      "n": 113859
+    }
+  }
+}

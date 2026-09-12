@@ -1,0 +1,21 @@
+#!/bin/bash
+# The pre-registered shelter x mortality analysis: R004 reconciliation, M2 primary estimate,
+# M3 identification gates, M4 robustness. See src/agriwebb/run_shelter_mortality_analysis.py.
+#   qsub pbs_scripts/run_shelter_mortality_analysis.pbs
+#PBS -N shelter_mortality
+#PBS -l mem=32GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=05:00:00
+#PBS -l storage=gdata/xe2+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+set -e
+source /g/data/xe2/cb8590/miniconda/etc/profile.d/conda.sh
+conda activate /g/data/xe2/cb8590/miniconda/envs/shelterbelts
+cd /home/147/cb8590/Projects/agriwebb
+python -u src/agriwebb/run_shelter_mortality_analysis.py \
+  > output/data-scoping/shelter_mortality_analysis.log 2>&1
