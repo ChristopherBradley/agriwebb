@@ -53,3 +53,6 @@ output/data-scoping/*schema_probe*.json
 
 # ---- Fitted models: derived from beta-farm data, regenerable by train_model.py ----
 *.joblib
+
+# ---- Run logs: diagnostics print records from the farm data. Removed from history on 2026-12-17. ----
+*.log
