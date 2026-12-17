@@ -42,3 +42,14 @@ output/experiment/data/
 # One row per real death record, keyed to encrypted paddock IDs. The aggregate .json
 # summaries next to them are counts only and ARE tracked.
 output/data-scoping/*.csv
+
+# ---- Schema probes that print sample rows (tenant, farm and paddock IDs with their records) ----
+# Row-level data under the research agreement. Removed from history on 2026-12-17.
+output/data-scoping/*schema_probe*.json
+
+# ---- PBS logs written with -o/-e into pbs_scripts/logs ----
+*.OU
+*.ER
+
+# ---- Fitted models: derived from beta-farm data, regenerable by train_model.py ----
+*.joblib
