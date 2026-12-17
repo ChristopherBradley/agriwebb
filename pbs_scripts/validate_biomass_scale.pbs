@@ -1,0 +1,19 @@
+#!/bin/bash
+# Measures whether applying the paddock-trained model per-10m-pixel is defensible:
+# mean(f(pixels)) vs f(mean(pixels)) vs CIBO, on real paddocks. See validate_scale.py.
+#   qsub pbs_scripts/validate_biomass_scale.pbs
+#PBS -N val_biomass_scale
+#PBS -l mem=16GB
+#PBS -l ncpus=4
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=02:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/validate_scale.py --n-paddocks 25 --n-scenes 6

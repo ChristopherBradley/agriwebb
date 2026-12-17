@@ -1,0 +1,26 @@
+#!/bin/bash
+# South Australia / Western Australia only -- the two states left at 0 coverage.
+# Deliberately LOW concurrency (5 jobs, not 40). On 2026-09-12, 48 simultaneous shards saturated
+# gdata/ka08: a paddock that reads in 121s from a login node took 7194s on a compute node at 1.2%
+# CPU efficiency with >1000 TIFFFillTile read errors. The bottleneck is filesystem bandwidth, not
+# cores, so past ~10-20 concurrent readers more jobs make the whole set slower, not faster.
+# Timeout raised to 2400s as insurance while still bounding a wedged read.
+#   for i in 0 1 2 3 4; do qsub -v SHARD=$i,NSHARDS=5 pbs_scripts/extract_s2_biomass_sawa.pbs; done
+#PBS -N s2_bio_sawa
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=04:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py \
+    --gpkg output/experiment/data/biomass_sawa_paddocks.gpkg \
+    --per-paddock-timeout 2400 \
+    --shard "${SHARD}" --n-shards "${NSHARDS}"

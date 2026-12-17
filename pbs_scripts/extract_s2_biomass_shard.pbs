@@ -1,0 +1,25 @@
+#!/bin/bash
+# One shard of the Sentinel-2 zonal-reflectance pull for the CIBO-emulation training set.
+# Gadi does not support PBS job arrays, so shards are submitted as separate jobs by
+# pbs_scripts/submit_biomass_shards.sh, which passes SHARD/NSHARDS/EXTRA via -v.
+# Paddocks are split round-robin, and each writes its own parquet, so shards never collide and
+# a re-qsub of any shard simply resumes it.
+# Walltime is 2.5h against a measured ~225s/paddock x ~25 paddocks/shard (~1.6h): short requests
+# backfill sooner on a busy queue, and because the extractor skips paddocks whose parquet already
+# exists, a shard cut off by walltime loses nothing -- just re-run submit_biomass_shards.sh.
+#PBS -N s2_bio_shard
+#PBS -l mem=12GB
+#PBS -l ncpus=1
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=02:30:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py \
+    --shard "${SHARD}" --n-shards "${NSHARDS}" ${EXTRA}

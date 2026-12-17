@@ -1,0 +1,20 @@
+#!/bin/bash
+# Second correctness/cost check: same 3 paddocks, but reading four short seasonal windows a year
+# instead of every clear scene of 2019-2026. Run alongside the full-range smoke test to measure
+# what the windowing actually buys before committing the full job.
+#   qsub pbs_scripts/extract_s2_biomass_smoketest_windows.pbs
+#PBS -N s2_bio_smoke_w
+#PBS -l mem=8GB
+#PBS -l ncpus=1
+#PBS -l jobfs=1GB
+#PBS -P xe2
+#PBS -l walltime=00:30:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py --limit 3 --season-windows

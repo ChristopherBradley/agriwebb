@@ -1,0 +1,21 @@
+#!/bin/bash
+# Full Sentinel-2 zonal-reflectance pull for the 489 CIBO-emulation training paddocks,
+# 2019-01-01 -> 2026-08-26. One small parquet per paddock in
+# /scratch/xe2/cb8590/agriwebb_biomass/s2_features, skipped on resume if already present --
+# a walltime cutoff just means re-qsub.
+#   qsub pbs_scripts/extract_s2_biomass.pbs
+#PBS -N s2_biomass
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=10:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py

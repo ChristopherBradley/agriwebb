@@ -1,0 +1,25 @@
+#!/bin/bash
+# Last attempt at the SA/WA paddocks, on copyq rather than normal.
+# Evidence this is the right queue: on `normal`, 5 concurrent jobs spent 4h walltime each and
+# used 22-41 SECONDS of CPU (0.2% efficiency), every paddock hitting the 2400s timeout with zero
+# output -- while the identical paddock reads in ~121s from a login node. The work is pure
+# /g/data read stall, not compute, and copyq is the queue provisioned for I/O-bound data movement.
+#   for i in 0 1; do qsub -v SHARD=$i,NSHARDS=2 pbs_scripts/extract_s2_biomass_copyq.pbs; done
+#PBS -N s2_bio_cq
+#PBS -l mem=16GB
+#PBS -l ncpus=1
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=05:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q copyq
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py \
+    --gpkg output/experiment/data/biomass_sawa_paddocks.gpkg \
+    --per-paddock-timeout 1200 \
+    --shard "${SHARD}" --n-shards "${NSHARDS}"

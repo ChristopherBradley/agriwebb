@@ -1,0 +1,20 @@
+#!/bin/bash
+# Train the CIBO emulator. The grid search is the expensive part (9 RF configurations x 3
+# GroupKFold folds), which is why this asks for real cores -- train_model.py reads PBS_NCPUS and
+# sizes joblib to the allocation rather than using n_jobs=-1, which oversubscribes the cpuset.
+#   qsub pbs_scripts/train_biomass_model.pbs
+#PBS -N train_biomass
+#PBS -l mem=32GB
+#PBS -l ncpus=12
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=03:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/train_model.py --target MEAN_TSDM --compositional

@@ -1,0 +1,31 @@
+#!/bin/bash
+# Everything that depends on a trained model: the scale validation that decides whether
+# per-pixel output is defensible, the EVI calibration the shelterbelts work asked for, and the
+# figures. Run after train_biomass_model.pbs has written
+# output/experiment/models/cibo_emulator_mean_tsdm.joblib.
+#   qsub pbs_scripts/biomass_post_training.pbs
+# validate_scale.py re-reads Sentinel-2, so this needs gdata/ka08 and stays single-threaded --
+# see the concurrency note in extract_s2_biomass_sawa.pbs.
+#PBS -N biomass_post
+#PBS -l mem=24GB
+#PBS -l ncpus=6
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=03:00:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+
+echo "=================== EVI calibration ==================="
+python3 -u src/agriwebb/biomass/evi_calibration.py
+
+echo "=================== scale validation =================="
+python3 -u src/agriwebb/biomass/validate_scale.py --n-paddocks 25 --n-scenes 6
+
+echo "=================== figures ==========================="
+python3 -u src/agriwebb/biomass/make_figures.py

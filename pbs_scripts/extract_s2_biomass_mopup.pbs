@@ -1,0 +1,25 @@
+#!/bin/bash
+# Prioritised mop-up for the CIBO-emulation feature pull.
+# Shards walk their paddock list in file order, and biomass_training_paddocks.gpkg is grouped by
+# state, so every shard reached NSW first and South Australia / Western Australia last -- after
+# 2h of wall time those two states still had 0 of 37 paddocks extracted. This job runs against
+# biomass_remaining_paddocks.gpkg, which holds only the not-yet-done paddocks ordered
+# least-covered-state first, so coverage is fixed before walltime rather than after it.
+#   qsub -v SHARD=0,NSHARDS=10 pbs_scripts/extract_s2_biomass_mopup.pbs
+#PBS -N s2_bio_mop
+#PBS -l mem=12GB
+#PBS -l ncpus=1
+#PBS -l jobfs=2GB
+#PBS -P xe2
+#PBS -l walltime=02:30:00
+#PBS -l storage=gdata/xe2+gdata/v10+gdata/ka08+scratch/xe2
+#PBS -q normal
+#PBS -j oe
+#PBS -o pbs_scripts/logs/
+
+cd /home/147/cb8590/Projects/agriwebb
+module use /g/data/v10/public/modules/modulefiles
+module load dea/20231204
+python3 -u src/agriwebb/biomass/extract_s2_features.py \
+    --gpkg output/experiment/data/biomass_remaining_paddocks.gpkg \
+    --shard "${SHARD}" --n-shards "${NSHARDS}"
